@@ -46,6 +46,14 @@ Banned, in scripts and in PR comments alike:
 - Closers that summarize or shrug: "In conclusion", "Only time will tell", "Remains to be seen".
 - Fake balance. If one side is right, say so.
 - Hedging stacks ("may potentially", "could arguably").
+- Announcing the scaffolding: "my claim", "my thesis", "my ruling", "here is my verdict", "I rule".
+  Thesis, objection, and ruling are words for planning the episode. Listeners should hear only the
+  argument. Columnists carry the opinion inside the sentences:
+  - State the position as a fact about the world: "Codebreaking is becoming classified again."
+  - Put the verdict in what someone should do: "NIST should run the program, and publish by default."
+  - Answer the objection directly, and say where it fails: "The objection holds for the old math.
+    It fails for the new."
+  - Save "I" for the places where it carries information: a disclosure, a labeled guess, a changed mind.
 
 On air:
 - Credit any borrowed framing or phrase by outlet or author, out loud.
@@ -92,6 +100,7 @@ Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below ar
 1. **Cold open** (about 20 seconds). A concrete scene, number, or quote. No greeting.
 2. Sting, then the ident: "This is Second Order. It's Friday, <date>."
 3. **The argument** (about 4 min). The thesis, the evidence, the strongest objection, the ruling.
+   These are the parts to plan. Never name them on air; see "Announcing the scaffolding" above.
 4. Sting. **The ledger** (about 30 seconds). Three other developments that shaped the view, one line each.
 5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why.
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.

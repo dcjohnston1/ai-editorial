@@ -14,6 +14,8 @@ RULES = [
     (r"\b(let'?s dive in|here'?s the thing|in a world where|in conclusion|only time will tell|"
      r"remains to be seen|at the end of the day|buckle up)\b", "throat clearing or shrug"),
     (r"\b(may|might|could) (potentially|possibly|arguably)\b", "hedging stack"),
+    (r"\bmy (claim|thesis|ruling|verdict)\b|\bhere is my\b|\bI rule\b",
+     "announcing the scaffolding: state the position, do not label it"),
     (r"^[^#>\[].{0,80}\?$", "rhetorical question as a line; check it"),
 ]
 
