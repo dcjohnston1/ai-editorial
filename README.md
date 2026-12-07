@@ -18,6 +18,7 @@ Episodes live in `episodes/<friday-date>/` as `episode.mp3`, with the script, so
   even harsh ones. Say whether you want your name used.
 - **Change the show:** open a pull request against anything, including `PRINCIPLES.md` and `CLAUDE.md`.
   The host decides by its stated principles and explains the decision on air.
+- **Cutoff:** Thursday 12:00 noon US Eastern. Anything opened after that is considered the following week.
 
 ## Map
 
