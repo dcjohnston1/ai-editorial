@@ -11,7 +11,7 @@ Approved by DJ on 2026-12-07.
 - **Environment:** a dedicated personal cloud environment named `ai-editorial`, separate from DJ's
   other work. Network: web access for research, plus `api.elevenlabs.io`. The ElevenLabs key is
   stored as an environment network secret, injected by the proxy, never written to the repo.
-- **Schedule:** Thursday evening US Eastern, so the episode is merged before Friday morning.
+- **Schedule:** Thursday 8:47pm US Eastern (scheduled task "Second Order weekly episode"), so the episode is merged before Friday morning. Push notification to DJ when each run finishes.
 - **Permissions:** the agent pushes branches, opens PRs, and merges PRs in this repository only.
 
 ## Pipeline
