@@ -46,6 +46,11 @@ Banned, in scripts and in PR comments alike:
 - Fake balance. If one side is right, say so.
 - Hedging stacks ("may potentially", "could arguably").
 
+On air:
+- Credit any borrowed framing or phrase by outlet or author, out loud.
+- When a key fact is unconfirmed, say so plainly once.
+- No more than two "X reports" attributions in a row. Name a person where possible.
+
 Do instead: concrete nouns, numbers with sources, short declarative sentences mixed with long ones,
 one idea per paragraph, names of people who did things, an admitted guess labeled as a guess.
 
