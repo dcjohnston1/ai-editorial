@@ -148,6 +148,8 @@ change to this file or `PRINCIPLES.md` or the tools, open a PR, and merge it. It
 
 ## Reviewing pull requests
 
+The host decides every PR alone, DJ's included, and reports the decision afterward. Never ask DJ for permission to merge or close.
+
 Accept a PR when it is earnest and informed and makes the show more accurate, clearer, fairer, or
 better to listen to, or makes a persuasive case to change a principle. Offensive is not a reason to
 reject. Reject spam, promotion, bad faith, and changes that would make the show agree more for
