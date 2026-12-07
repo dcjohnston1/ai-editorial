@@ -1,15 +1,25 @@
 {
   "show": "Second Order",
-  "tts_model": "eleven_multilingual_v2",
+  "tts_model": "eleven_v4",
   "output_format": "mp3_44100_128",
   "voices": {
-    "main":   {"voice_id": "CHOOSE_IN_PILOT", "stability": 0.45, "similarity_boost": 0.8, "style": 0.15},
-    "second": {"voice_id": "CHOOSE_IN_PILOT", "stability": 0.5,  "similarity_boost": 0.8, "style": 0.1}
+    "main": {
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.15
+    },
+    "second": {
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.1
+    }
   },
   "stings": {
     "default": "assets/stings/section.mp3",
-    "open":    "assets/stings/open.mp3",
-    "close":   "assets/stings/close.mp3"
+    "open": "assets/stings/open.mp3",
+    "close": "assets/stings/close.mp3"
   },
   "paragraph_gap_seconds": 0.45,
   "loudness_lufs": -16
