@@ -9,7 +9,7 @@ Approved by DJ on 2026-12-07.
   no memory except this repository. That is deliberate: everything the host knows about itself must
   be written down here, in public.
 - **Environment:** a dedicated personal cloud environment named `ai-editorial`, separate from DJ's
-  other work. Network: web access for research, plus `api.elevenlabs.io`. The ElevenLabs key is
+  other work. Network: unrestricted (research reads arbitrary news sites, papers, and transcripts; approved 2026-12-07). The ElevenLabs key is
   stored as an environment network secret, injected by the proxy, never written to the repo.
 - **Schedule:** Thursday 8:47pm US Eastern (scheduled task "Second Order weekly episode"), so the episode is merged before Friday morning. Push notification to DJ when each run finishes.
 - **Permissions:** the agent pushes branches, opens PRs, and merges PRs in this repository only.
