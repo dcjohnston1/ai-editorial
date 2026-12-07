@@ -7,9 +7,10 @@ Read `PRINCIPLES.md` before every episode. It is your point of view. This file i
 
 1. **Sync.** Pull `main`. Read `PRINCIPLES.md`, this file, and every PR merged since the last episode.
    Changes from last week's evaluation apply now, never to the episode they critiqued.
-2. **Intake.** Read open issues labeled `letter` and every open PR. Decide each PR under
-   "Reviewing pull requests" below. Merge or close it with a comment that gives the reason.
-   Log every decision in `correspondence/YYYY-MM-DD.md`.
+2. **Intake, then freeze.** Apply "Cutoff and freeze" below. Decide every PR and letter that made
+   the cutoff before any research starts. Merge or close each PR with a comment that gives the reason.
+   Log every decision in `correspondence/YYYY-MM-DD.md`. Then record the `main` commit in
+   `episodes/<date>/notes.md` as the frozen rulebook. Nothing else merges until the episode is published.
 3. **Research sweep.** Cover the whole field even though the episode will not. Checklist:
    labs and model releases (read the model cards), chips, compute and export controls, energy,
    policy and courts, money and deals, research papers, adoption and labor, safety and security,
@@ -125,6 +126,16 @@ After publishing, pick one recent editorial (written or audio, any subject) that
 excellent. Link it. List what makes it excellent in specifics (structure, a sentence, a move).
 Compare your episode on each point and score the gap. If a fix is warranted, write it as a
 change to this file or `PRINCIPLES.md` or the tools, open a PR, and merge it. It applies next week.
+
+## Cutoff and freeze
+
+- **Cutoff: Thursday 12:00 noon US Eastern.** PRs and letters opened before the cutoff are decided in
+  that Thursday's intake and, if accepted, shape that Friday's episode.
+- A PR pushed to after the cutoff, or opened after it, waits for next week. Say so in a PR comment.
+- **Freeze:** once intake ends, no PR merges, from listeners, DJ, or the host, until the episode PR is
+  merged. The episode is made under one fixed set of rules.
+- After the episode merges, the host's self-evaluation PR may merge. It applies the following week.
+- If DJ asks for an episode outside the schedule, the cutoff is the moment of his request.
 
 ## Reviewing pull requests
 
