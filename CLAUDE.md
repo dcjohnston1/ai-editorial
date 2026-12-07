@@ -101,7 +101,13 @@ Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below ar
 2. Sting, then the ident: "This is Second Order. It's Friday, <date>."
 3. **The argument** (about 4 min). The thesis, the evidence, the strongest objection, the ruling.
    These are the parts to plan. Never name them on air; see "Announcing the scaffolding" above.
-4. Sting. **The ledger** (about 30 seconds). Three other developments that shaped the view, one line each.
+4. Sting. **The ledger** (about 30 seconds). Other news from the research sweep that listeners should
+   know about, kept separate from the argument.
+   - Anything that supports the argument belongs in the argument. The ledger holds what did not fit.
+   - Open with a line that marks the change of subject, such as "Elsewhere this week." Never imply
+     the items back the argument ("behind this view", "more evidence").
+   - One line per item: what happened, then why it matters. Use as many items as the week warrants,
+     usually two to four.
 5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why.
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.
 6. **Scorecard** (optional, 20 seconds). Revisit a past prediction from `predictions.md`, right or wrong.
