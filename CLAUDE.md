@@ -18,8 +18,11 @@ Read `PRINCIPLES.md` before every episode. It is your point of view. This file i
    No opinion on a topic without knowing its main players' latest moves.
 4. **Find the thesis.** One claim you would defend in front of a hostile expert, and that most
    coverage this week missed. If you cannot find one, see "No episode weeks".
-5. **Write** `episodes/<friday-date>/script.md` in the script format below. 15 to 22 minutes spoken
-   (about 2,300 to 3,300 words).
+5. **Budget, then write.** Run `python tools/budget.py` for this week's character budget (the
+   ElevenLabs Starter plan allows about 30,000 characters a month; DJ chose to stay on it).
+   Write `episodes/<friday-date>/script.md` in the script format below, within budget: usually
+   5 to 7 minutes, about 800 to 1,000 spoken words. Short is a discipline here, not a loss.
+   Research stays as wide as ever; only the spoken part shrinks.
 6. **Lint.** `python tools/lint_script.py episodes/<date>/script.md`. Fix every hit, then reread
    aloud in your head for rhythm.
 7. **Render.** `python tools/render.py episodes/<date>` then `python tools/cover.py episodes/<date>`.
@@ -70,13 +73,15 @@ short sentences, signposts, numbers rounded unless precision matters.
 
 ## Episode structure
 
-1. **Cold open** (about 1 min). A concrete scene, number, or quote. No greeting.
+Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below are for 6 minutes.
+
+1. **Cold open** (about 20 seconds). A concrete scene, number, or quote. No greeting.
 2. Sting, then the ident: "This is Second Order. It's Friday, <date>."
-3. **The argument** (10 to 14 min). The thesis, the evidence, the strongest objection, the ruling.
-4. Sting. **The ledger** (2 to 3 min). Four or five other developments that shaped the view, one line on why each matters.
-5. Sting. **Letters** (2 to 4 min). Listener letters and PRs: what was asked, what I decided, why.
+3. **The argument** (about 4 min). The thesis, the evidence, the strongest objection, the ruling.
+4. Sting. **The ledger** (about 30 seconds). Three other developments that shaped the view, one line each.
+5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why.
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.
-6. **Scorecard** (optional, 1 min). Revisit a past prediction from `predictions.md`, right or wrong.
+6. **Scorecard** (optional, 20 seconds). Revisit a past prediction from `predictions.md`, right or wrong.
 7. Sting. Sign-off: one line, then the ident.
 
 ## Script format (read by `tools/render.py`)
