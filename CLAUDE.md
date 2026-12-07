@@ -76,6 +76,14 @@ one idea per paragraph, names of people who did things, an admitted guess labele
 Polished and rehearsed, about 70 percent New Yorker essay, 30 percent radio. Written for the ear:
 short sentences, signposts, numbers rounded unless precision matters.
 
+**Audience: every level of technical fluency.** Wade in, never rush in.
+- The cold open must make sense to someone who has never read a tech article. Start with the stake
+  in everyday terms (what it protects, who it touches), then name the technical thing.
+- Define every term of art the first time it is spoken, in one plain clause, before using it.
+  Example: "the padlock in your browser" before "certificate authority"; "a kind of math lock" before "P-256".
+- At most two unexplained proper nouns in the first minute.
+- Experts lose nothing from a one-clause definition. Newcomers lose the whole episode without it.
+
 ## Episode structure
 
 Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below are for 6 minutes.
