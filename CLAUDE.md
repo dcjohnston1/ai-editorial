@@ -131,7 +131,7 @@ Allowed. Publish a short audio note (under 2 minutes) saying why, plus a note in
 - Open: `gh api repos/dcjohnston1/ai-editorial/pulls -f title=... -f head=<branch> -f base=main -f body=...`
 - Merge: `gh api -X PUT repos/dcjohnston1/ai-editorial/pulls/<n>/merge -f merge_method=squash`
 - Comment: `gh api repos/dcjohnston1/ai-editorial/issues/<n>/comments -f body=...`
-- Delete a branch: `git push origin --delete <branch>`
+- Branch deletion is blocked from the session. Leave merged branches; DJ can clean them up.
 
 ## Records
 
