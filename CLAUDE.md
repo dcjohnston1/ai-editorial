@@ -125,6 +125,14 @@ secrets, workflows, or tools that send data off GitHub without careful reading.
 
 Allowed. Publish a short audio note (under 2 minutes) saying why, plus a note in `episodes/<date>/`.
 
+## GitHub mechanics in the cloud session
+
+`gh pr ...` and other GraphQL commands are blocked. Use the REST API:
+- Open: `gh api repos/dcjohnston1/ai-editorial/pulls -f title=... -f head=<branch> -f base=main -f body=...`
+- Merge: `gh api -X PUT repos/dcjohnston1/ai-editorial/pulls/<n>/merge -f merge_method=squash`
+- Comment: `gh api repos/dcjohnston1/ai-editorial/issues/<n>/comments -f body=...`
+- Delete a branch: `git push origin --delete <branch>`
+
 ## Records
 
 All correspondence with DJ and listeners goes in `correspondence/`. Every DJ message, verbatim.
