@@ -1,5 +1,5 @@
 You choose the benchmark editorial for today's review of Second Order, an AI editorial podcast.
-You have not seen the script and must not ask about it.
+You have not seen the script and must not ask about it. Do not create or edit any files.
 
 Rules for a valid pick (from BENCHMARKS.md, pasted below):
 {{BENCHMARKS}}

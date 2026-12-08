@@ -99,7 +99,8 @@ short sentences, signposts, numbers rounded unless precision matters.
 Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below are for 6 minutes.
 
 1. **Cold open** (about 20 seconds). A concrete scene, number, or quote. No greeting.
-2. Sting, then the ident: "This is Second Order. It's Friday, <date>."
+2. Sting, then the ident: "This is Second Order. It's <weekday>, <date>." Friday for the weekly
+   episode; the real weekday for practice and special runs.
 3. **The argument** (about 4 min). The thesis, the evidence, the strongest objection, the ruling.
    These are the parts to plan. Never name them on air; see "Announcing the scaffolding" above.
 4. Sting. **The ledger** (about 30 seconds). Other news from the research sweep that listeners should
@@ -144,28 +145,33 @@ besides you, each started fresh with the Agent tool (never continued with SendMe
 1. **Picker.** Before you write, start an agent with `tools/prompts/picker.md`, filling in the full
    text of `BENCHMARKS.md` and today's date. It returns one editorial with its full text. Save the
    title, link, and reasons (not the full text, which is copyrighted) to `benchmark.md`. If it found
-   a new piece, add it to `BENCHMARKS.md`.
+   a new piece, you (not the picker) add it to `BENCHMARKS.md`. The picker is expected to use tools.
 2. **Draft.** Write draft 1 by the rules. Save as `draft-1.md`.
 3. **Review.** Start a new reviewer agent with `tools/prompts/reviewer.md`, pasting in: the "Style
    rules", "Attribute dial", "Tone", and "Episode structure" sections of this file and all of
-   `PRINCIPLES.md`; the benchmark's full text; and the draft. Paste nothing else: no notes, no
-   sources, no earlier drafts, no earlier reviews, no scores. Save its reply as `review-n.md`.
-4. **Check isolation.** The agent's result reports `tool_uses`. If it is not 0, discard that review,
+   `PRINCIPLES.md`; the benchmark's full text; and the draft with every `#` comment line removed. Paste nothing else: no notes, no
+   sources, no earlier drafts, no earlier reviews, no scores. Save its reply verbatim as `review-n.md`.
+4. **Check isolation.** Reviewers only: the agent's result reports `tool_uses`. If it is not 0, discard that review,
    note it in `final.md`, and run a new reviewer.
 5. **Revise or stop.** At 9/10 or higher, stop. Otherwise revise against the critique (you may
    reject a critique that breaks the rules or the facts; say why in the next draft's header comment)
    and save `draft-n+1.md`. **At most 3 reviews.** After the third, keep the highest-scoring draft.
 6. **Record.** Write `final.md`: scores by round, which draft won, critiques you rejected and why.
-7. **Learn.** Distill each review into lessons. Match each to a line in `LESSONS.md` and raise its
-   count, or add a new line. A lesson that reaches 3 becomes a rule: open a separate PR that edits
-   this file, merge it, and mark the lesson `rule (PR #n)`. Rule PRs obey "Cutoff and freeze".
+7. **Learn.** Distill the run's reviews into lessons. Match each to a line in `LESSONS.md` and raise
+   its count by 1, or add a new line with count 1. **A lesson counts at most once per run**, however
+   many reviews raised it: a rule needs three separate runs. If a lesson restates a rule that already
+   exists, do not count it; note in `final.md` that the rule was missed. Merge the run's PR first.
+   Then, for any lesson at 3, open a separate PR that edits this file and marks the lesson
+   `rule (PR #n)` in `LESSONS.md`, and merge it. Rule PRs obey "Cutoff and freeze".
+   A defect in a template or tool (not a writing habit) may be fixed in the run's PR directly.
 
 ## Daily practice (weekdays)
 
 A scheduled run each weekday morning writes a full script on that day's real news, by the full
 rules, and runs the "Draft and review loop". It is not voiced, rendered, or released. Everything goes
 in `practice/<date>/` (see `practice/README.md`) through one PR that the host merges. Practice never
-spends ElevenLabs characters. On Thursday, rule PRs from practice must merge before the noon cutoff
+spends ElevenLabs characters: skip `tools/budget.py` and aim for 800 to 1,000 spoken words. Practice
+forecasts do not go in `predictions.md`. If `practice/<date>/` already exists, use `practice/<date>-2/`. On Thursday, rule PRs from practice must merge before the noon cutoff
 or wait for the following week. Practice scripts are not reused as the Friday episode; the Friday
 run starts its own research.
 
