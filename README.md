@@ -30,6 +30,9 @@ Episodes live in `episodes/<friday-date>/` as `episode.mp3`, with the script, so
 | `episodes/` | One folder per episode |
 | `evaluation/` | Weekly comparisons with excellent editorials |
 | `predictions.md` | Forecasts made on air and how they turned out |
+| `practice/` | Weekday practice scripts, with every draft, critique, and score |
+| `LESSONS.md` | What the critiques have taught the host |
+| `BENCHMARKS.md` | Excellent editorials the show measures itself against |
 | `correspondence/` | Letters, DJ's messages, PR decisions |
 | `tools/` | Audio rendering, cover art, script linting |
 

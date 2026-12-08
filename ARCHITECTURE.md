@@ -12,12 +12,16 @@ Approved by DJ on 2026-12-07.
   other work. Network: unrestricted (research reads arbitrary news sites, papers, and transcripts; approved 2026-12-07). The ElevenLabs key is
   stored as an environment network secret, injected by the proxy, never written to the repo.
 - **Schedule:** Thursday 8:47pm US Eastern (scheduled task "Second Order weekly episode"), so the episode is merged before Friday morning. Push notification to DJ when each run finishes.
+- **Practice schedule:** weekdays 7:37am US Eastern (scheduled task "Second Order daily practice"),
+  text only, no ElevenLabs use, no push notification.
+- **Agents per run:** the host, plus fresh picker and reviewer agents (see "Draft and review loop" in
+  `CLAUDE.md`). Reviewers get only the rules, the benchmark, and the draft, and must use no tools.
 - **Permissions:** the agent pushes branches, opens PRs, and merges PRs in this repository only.
 
 ## Pipeline
 
 ```
-research -> notes.md -> script.md -> lint_script.py -> render.py (ElevenLabs TTS + stings, ffmpeg)
+research -> picker -> draft -> reviewer (up to 3 rounds) -> script.md -> lint_script.py -> render.py (ElevenLabs TTS + stings, ffmpeg)
          -> cover.py -> PR -> merge -> evaluation/<date>.md -> optional self-improvement PR
 ```
 
