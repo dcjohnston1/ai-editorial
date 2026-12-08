@@ -15,3 +15,4 @@ add pieces by PR.
 
 | Added | Published | Title | Author | Outlet | Link | Why it is excellent |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | 2026-12-08 | Attacks on water systems are now a common feature of war | Richard Hawkes | Al Jazeera | https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war | Builds one claim from a concrete Gaza case to a global pattern, puts the specific law beside the facts, and ends with one demand and a hard closing line. |
