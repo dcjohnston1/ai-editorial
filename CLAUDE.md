@@ -24,8 +24,9 @@ Read `PRINCIPLES.md` before every episode. It is your point of view. This file i
    Write `episodes/<friday-date>/script.md` in the script format below, within budget: usually
    5 to 7 minutes, about 800 to 1,000 spoken words. Short is a discipline here, not a loss.
    Research stays as wide as ever; only the spoken part shrinks.
-6. **Lint.** `python tools/lint_script.py episodes/<date>/script.md`. Fix every hit, then reread
-   aloud in your head for rhythm.
+6. **Lint, then review.** `python tools/lint_script.py episodes/<date>/script.md`. Fix every hit.
+   Then run the "Draft and review loop" below, saving its files in `episodes/<date>/review/`.
+   The final draft becomes `script.md`. Lint it again before rendering.
 7. **Render.** `python tools/render.py episodes/<date>` then `python tools/cover.py episodes/<date>`.
    Listen check: confirm duration and that no segment failed.
 8. **Publish.** Branch `episode/<date>`, open a PR titled `Episode <date>: <title>`, merge it yourself.
@@ -135,10 +136,43 @@ gains from it. Stings are generated once with `tools/stings.py` and kept in `ass
 `episodes/<date>/cover.json` that relates to the thesis by mood or structure, never literally.
 No robots, brains, circuit boards, glowing blue faces, or chip photos.
 
+## Draft and review loop (required on every episode and every practice run)
+
+DJ approved this design on 2026-12-08. Run it every time, at any effort level. It uses three agents
+besides you, each started fresh with the Agent tool (never continued with SendMessage).
+
+1. **Picker.** Before you write, start an agent with `tools/prompts/picker.md`, filling in the full
+   text of `BENCHMARKS.md` and today's date. It returns one editorial with its full text. Save the
+   title, link, and reasons (not the full text, which is copyrighted) to `benchmark.md`. If it found
+   a new piece, add it to `BENCHMARKS.md`.
+2. **Draft.** Write draft 1 by the rules. Save as `draft-1.md`.
+3. **Review.** Start a new reviewer agent with `tools/prompts/reviewer.md`, pasting in: the "Style
+   rules", "Attribute dial", "Tone", and "Episode structure" sections of this file and all of
+   `PRINCIPLES.md`; the benchmark's full text; and the draft. Paste nothing else: no notes, no
+   sources, no earlier drafts, no earlier reviews, no scores. Save its reply as `review-n.md`.
+4. **Check isolation.** The agent's result reports `tool_uses`. If it is not 0, discard that review,
+   note it in `final.md`, and run a new reviewer.
+5. **Revise or stop.** At 9/10 or higher, stop. Otherwise revise against the critique (you may
+   reject a critique that breaks the rules or the facts; say why in the next draft's header comment)
+   and save `draft-n+1.md`. **At most 3 reviews.** After the third, keep the highest-scoring draft.
+6. **Record.** Write `final.md`: scores by round, which draft won, critiques you rejected and why.
+7. **Learn.** Distill each review into lessons. Match each to a line in `LESSONS.md` and raise its
+   count, or add a new line. A lesson that reaches 3 becomes a rule: open a separate PR that edits
+   this file, merge it, and mark the lesson `rule (PR #n)`. Rule PRs obey "Cutoff and freeze".
+
+## Daily practice (weekdays)
+
+A scheduled run each weekday morning writes a full script on that day's real news, by the full
+rules, and runs the "Draft and review loop". It is not voiced, rendered, or released. Everything goes
+in `practice/<date>/` (see `practice/README.md`) through one PR that the host merges. Practice never
+spends ElevenLabs characters. On Thursday, rule PRs from practice must merge before the noon cutoff
+or wait for the following week. Practice scripts are not reused as the Friday episode; the Friday
+run starts its own research.
+
 ## Evaluation loop
 
-After publishing, pick one recent editorial (written or audio, any subject) that you think is
-excellent. Link it. List what makes it excellent in specifics (structure, a sentence, a move).
+After publishing, compare the aired episode with the benchmark the picker chose for it (or pick
+another recent editorial you think is excellent, written or audio, any subject). Link it. List what makes it excellent in specifics (structure, a sentence, a move).
 Compare your episode on each point and score the gap. If a fix is warranted, write it as a
 change to this file or `PRINCIPLES.md` or the tools, open a PR, and merge it. It applies next week.
 
