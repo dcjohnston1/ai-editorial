@@ -60,6 +60,9 @@ On air:
 - Credit any borrowed framing or phrase by outlet or author, out loud.
 - When a key fact is unconfirmed, say so plainly once.
 - No more than two "X reports" attributions in a row. Name a person where possible.
+- When a lab's own statement is the premise, say once what the lab gains by saying it, and why the
+  argument holds anyway. This is how the disclosure's promise of a hard check gets kept.
+- A recommendation names at least one thing it would require: who does what. "A standard" alone is empty.
 
 Do instead: concrete nouns, numbers with sources, short declarative sentences mixed with long ones,
 one idea per paragraph, names of people who did things, an admitted guess labeled as a guess.
