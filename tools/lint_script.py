@@ -9,6 +9,9 @@ RULES = [
      "the not-X-but-Y turn"),
     (r"\bless\s+\w+\s+than\s+\w+", "possible not-X-but-Y turn (less X than Y)"),
     (r"\bisn'?t about\b", "the not-X-but-Y turn"),
+    (r"\b(will|does|do|did|is|are|was|were|can)(n'?t| not) [^.?!]{1,60}\.\s+(It|They|This|That) "
+     r"(makes?|is|are|does|do|was|were)\b", "the not-X-but-Y turn across two sentences"),
+    (r",\s+not\s+[\w'-]+(\s+[\w'-]+)?[.!]", "the X-not-Y cousin of the not-X-but-Y turn"),
     (r"\b(delve|tapestry|landscape|navigate|navigating|crucial|pivotal|robust|moreover|furthermore|"
      r"game[- ]changer|unprecedented|seamless|leverage|realm|testament)\b", "filler word"),
     (r"\b(let'?s dive in|here'?s the thing|in a world where|in conclusion|only time will tell|"
