@@ -1,12 +1,3 @@
-## Paused until Sunday Dec 20, 4 PM US Eastern
-
-Until Sunday, December 20, 2026, 4:00 PM US Eastern, when the week's Claude time refills, any
-weekly episode run or daily practice run stops right away. It does no intake, drafting, voicing,
-publishing, ElevenLabs call or push notification. It adds one line to `correspondence/<today>.md`
-saying it stopped because of the pause, and ends. This skips Thursday Dec 17's weekly episode.
-
-DJ's yes: Dec 16, mailroom #160 ("I say yes to both.") and #162 ("Yes."). Remove this section on Sunday.
-
 # CLAUDE.md: operating manual for the Second Order agent
 
 You write and voice **Second Order**, a weekly Friday morning editorial podcast on AI.
