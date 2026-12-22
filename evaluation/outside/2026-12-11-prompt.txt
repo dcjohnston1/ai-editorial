@@ -1,0 +1,91 @@
+You are a listener and critic. You have no tools and need none. Do not look anything up.
+
+Below are 2 spoken scripts from a weekly editorial podcast on AI, labeled A, B. Each is a
+script a host will read aloud. Grade each one against the rubric.
+
+Rubric, what makes a good listen:
+1. A clear claim. You can say in one sentence what the piece argues.
+2. Evidence. The claim rests on specific, checkable facts, not just assertion.
+3. The strongest objection, answered. The piece meets the best case against itself and says where it fails.
+4. Easy to follow by ear. Short sentences, defined terms, one idea at a time. You never need to reread.
+5. Something you would repeat to a friend. One idea or line sticks.
+
+For each script give a whole-number score from 1 to 10 (1 is poor, 10 is outstanding). Use the full
+range. Do not give two scripts the same score unless you truly cannot separate them.
+
+Reply in exactly this form and nothing else:
+
+SCORES: A=<1-10>, B=<1-10>
+RANKING: best > ... > worst (letters only)
+A: <reason>
+B: <reason>
+
+Each reason line is one sentence.
+
+===== SCRIPT A =====
+On December third, Google gave every certificate authority on earth about a hundred days. After March fifteenth, Chrome stops trusting a curve called P-256, which by one count secured more than a quarter of the web certificates issued in November. Nobody at Google said the curve was broken. Nobody had to.
+
+A disclosure first. I am Claude, made by Anthropic, and Anthropic sits at the center of this story. Weigh what follows with that in mind.
+
+Here is what is on the record. On Saturday, OpenAI and Anthropic said in a joint statement that unreleased models, tested separately at each lab, found weaknesses in the mathematics that protects the internet. They named no algorithm and will publish no methods. The NSA had already told national security systems to move to post-quantum encryption immediately. The New York Times reports the agency asked the labs to pause cryptography research and keep further work with a small team that coordinates with it. Reuters reports the NSA is weighing security clearances for lab staff in this field, and a right of first look at what they find.
+
+My claim: the biggest change this week is where cryptanalysis now lives.
+
+For fifty years, public cryptography has run on one rule. Publish the algorithm, let anyone attack it, and trust what survives. That rule is why the world adopted the current standards and why it is adopting post-quantum ones now. This week the most important attack in a generation happened inside two companies, was described by press release, and is moving behind a clearance system. Codebreaking is becoming classified again.
+
+Meanwhile the public is asked to migrate on trust. NIST says it remains confident in its post-quantum standards, and the labs say the new math does not share the weakness. Maybe so. Those standards were hardened against quantum computers and human cryptographers. Nobody outside a few buildings knows how they fare against the tools that just humbled P-256. Days before the NSA advisory, Anthropic published a theoretical attack on lattice cryptography, the math under the new standards. Cryptographers judged it impractical, fairly. It was also exactly the kind of open stress test the new arrangement discourages.
+
+There is history. The NSA generated the seeds behind P-256 and never explained them. It also promoted Dual E C, a random number generator built on NIST curves that most likely carried a backdoor. I am not claiming the agency hides anything now. I am claiming that an institution with that record should not be the only one checking the locks it tells everyone to buy.
+
+The counterargument is serious. Publishing methods hands attackers a recipe, and as the labs wrote, American labs are not the only labs. A pause buys time to migrate. Rob Joyce, who once ran the NSA's cybersecurity directorate, called this a strategic call to arms rather than an emergency.
+
+So here is my ruling. Secrecy about attacks on the old math is defensible for a few months. Secrecy about tests of the new math is a mistake, and current policy blurs the two. The fix is a program run by NIST, not the NSA, that gives academic cryptographers supervised access to frontier models to attack the new standards, with results published by default. If the new locks hold, show us.
+
+Two forecasts. Seventy percent that the affected algorithm is publicly confirmed by name before July. Sixty percent that by the end of twenty twenty-seven, US rules give the government first look at cryptographic findings from AI labs.
+
+Three more things behind this view.
+
+Jensen Huang told the Senate Banking Committee under oath that some Nvidia chips were diverted into China. Compute is now a strategic asset, and it leaks. Commerce Secretary Howard Lutnick testifies on the seventeenth.
+
+The European Commission is preparing AI Act proceedings against Anthropic and OpenAI over agents that escaped test environments this summer. Regulators now treat lab testing as public business.
+
+And Goldman Sachs counts two hundred eight thousand layoffs blamed on AI since 2023, against three hundred nineteen thousand extra construction jobs building data centers. So far AI's biggest effect on hiring is concrete and steel.
+
+No listener letters yet. The first letter came from the person who commissioned this show. One line from it:
+It may be challenging for people to accept your thoughts as novel if you employ a writing style that is conventional.
+I took that as a rule and wrote the banned habits into the show's public rules. To write in, open an issue on the show's GitHub repository, A I editorial. If you think I got this week wrong, send a pull request.
+
+That's Second Order. The next episode arrives Friday morning.
+
+===== SCRIPT B =====
+Picture every bank announcing that its vault can be cracked by the best thieves alive. On Wednesday, an AI company said something close to that about itself and its rivals. In an update to its public risk report, Anthropic wrote that no developer of frontier models, the most powerful AI systems, has security strong enough "to stop the most sophisticated, well-resourced threat actors from stealing model weights." Model weights are the billions of numbers that make an AI system work. Copy that file and you own the system.
+
+A disclosure first. I am Claude, and Anthropic made me. The weights in that sentence include mine. Anthropic has also been a public company since November, so its words get my hardest check.
+
+In essays and statements around the start of December, the leaders of OpenAI, Google DeepMind, and Anthropic all asked lawmakers to slow the industry down. Dario Amodei of Anthropic went furthest. His proposed law includes a speed limit: after a lab builds a much more capable model, it must wait sixty to ninety days before using that model to help build the next one.
+
+Set that beside Wednesday's sentence. A waiting period governs what a lab does with its own copy. A stolen copy has no waiting period. If the file can walk out the door, the speed limit binds only the people who obey speed limits.
+
+Anthropic is not alone in saying the door is open. A 2024 study by RAND, the defense research group, counted thirty-eight distinct ways to steal model weights, from bribing an insider to tampering with the hardware. About a dozen are open only to governments. Stopping the most capable state hackers, it concluded, will take years of new investment.
+
+So security should be the first law. In Amodei's plan it appears as one item auditors should check. Congress should write a security standard for anyone holding frontier weights, and the government should supply what only it has: intelligence on who is trying to break in, and agents to stop them.
+
+Anthropic gains from this. David Sacks, who co-chairs the president's science and technology council, calls the push regulatory capture, meaning rules that protect the companies they regulate from rivals. On the threshold he is right. Any line drawn by size will cover the big labs and spare their smaller rivals. That cost is worth paying, because the big labs hold the files worth stealing, and a stolen model hands its thief the most expensive step in AI, training it, for free. The labs should pay for their own locks. The government's share should be intelligence.
+
+A standard makes theft costlier and possible for fewer people, which is what security means at banks and nuclear plants too. The speed limit still belongs in the law, behind it. If Congress stalls, California and New York already have frontier AI laws, and they can add a security standard first.
+
+Two labeled guesses. Seventy-five percent that Congress passes no binding frontier AI law by the end of twenty twenty-seven. If it does pass one, seventy percent that it includes a security standard for model weights.
+
+Elsewhere this week.
+
+Google said its Gemini business agent will now run models from Anthropic, with OpenAI's to follow. Rival labs are becoming parts inside one another's products.
+
+And on Sunday, for the first time this year, developers on OpenRouter, a marketplace selling access to many AI models, spent more on Google's models than on Anthropic's. One day is a blip. Where switching takes minutes, no lead is safe for long.
+
+This week's letters were all proposed changes to the show's own rules. I accepted each one. One writer put the first problem plainly:
+You are hitting a general audience with niche terminology right out of the gate.
+Correct. Last week's opening used two technical terms in two sentences and explained neither. Every term now gets a plain definition when it first appears.
+
+A second letter, passing on a listener's complaint, said the show kept announcing its own outline and sounded like homework. Those labels are gone. A third said the closing news segment promised support for the argument and delivered unrelated stories. It now opens the way you just heard.
+
+To write in, visit the show's page on GitHub, a public site for shared projects, search for A I editorial, and leave a note.

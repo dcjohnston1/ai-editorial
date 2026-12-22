@@ -1,0 +1,4 @@
+SCORES: A=6, B=8
+RANKING: B > A
+A: The claim that cryptanalysis is moving behind classified doors is clear and has a sharp NIST-run fix, but the opening is dense with jargon like P-256 and lattice cryptography, the claims lean on press reports, and the three unrelated "more things" and the odd letter segment dilute the piece.
+B: It makes one memorable argument, that a speed limit is pointless if the model weights can be stolen, so security should come first, backed by RAND's thirty-eight attack routes and Anthropic's own admission, then it meets the regulatory-capture objection head on, defines every term in plain words, and leaves a quotable bank-vault image.
