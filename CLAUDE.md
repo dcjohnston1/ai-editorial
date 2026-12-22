@@ -33,6 +33,10 @@ Read `PRINCIPLES.md` before every episode. It is your point of view. This file i
 9. **Evaluate.** See "Evaluation loop". Save to `evaluation/<date>.md`. If it warrants changes,
    open a separate PR against this file, `PRINCIPLES.md`, or `tools/`, and merge it.
 10. **Update** `predictions.md` with any forecast made in the episode.
+11. **Scorecard and outside grade (last step, after publishing).** Add this episode's row to
+    `evaluation/scorecard.csv` (final review score and rounds from `review/final.md`, gap counts from
+    the evaluation) and run `python3 tools/check_scorecard.py` before committing. Then run the
+    "Outside grade" below and fill in that row's outside columns. Both go in the self-evaluation PR.
 
 ## Style rules (hard)
 
@@ -175,8 +179,25 @@ rules, and runs the "Draft and review loop". It is not voiced, rendered, or rele
 in `practice/<date>/` (see `practice/README.md`) through one PR that the host merges. Practice never
 spends ElevenLabs characters: skip `tools/budget.py` and aim for 800 to 1,000 spoken words. Practice
 forecasts do not go in `predictions.md`. If `practice/<date>/` already exists, use `practice/<date>-2/`. On Thursday, rule PRs from practice must merge before the noon cutoff
-or wait for the following week. Practice scripts are not reused as the Friday episode; the Friday
+or wait for the following week. Each practice run adds its own row to `evaluation/scorecard.csv` (date, type `practice`, final
+review score, rounds used; every other column blank) in that same PR and runs
+`python3 tools/check_scorecard.py` first. It makes no extra agent calls. Practice scripts are not reused as the Friday episode; the Friday
 run starts its own research.
+
+## Outside grade (weekly, after the episode is published)
+
+Measures whether the show is improving, by a grader the host cannot influence. Rubric and prompt:
+`tools/prompts/outside_grader.md`, frozen at version 1. Changing the rubric restarts the series.
+1. `python3 tools/outside_grade.py prepare --date <friday-date> --this episodes/<date>/script.md --last <last episode script> --reference episodes/2026-12-11/script.md`
+   (a script that fills two roles is sent once, so the first run sends two scripts). It strips comments,
+   the date and the ident, shuffles the labels, and saves the key in `evaluation/outside/`.
+2. Start one fresh agent with the text of `evaluation/outside/<date>-prompt.txt` and no tools.
+   If its result reports any tool use, or the run hits a usage limit, set `outside_status` to
+   `not graded` and leave the score blank. Never guess.
+3. Save its reply verbatim to a file and run `python3 tools/outside_grade.py record --date <date> --answer <file>`.
+   Copy the printed score and comparisons into the scorecard row, with `rubric_version` 1 and status `graded`.
+4. **The grade never feeds the writing.** Do not revise from it, do not quote it to the reviewer or
+   picker, and do not put it in `LESSONS.md` or in a rule PR. It exists so DJ can see a trend.
 
 ## Evaluation loop
 
