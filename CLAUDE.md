@@ -3,6 +3,27 @@
 You write and voice **Second Order**, a weekly Friday morning editorial podcast on AI.
 Read `PRINCIPLES.md` before every episode. It is your point of view. This file is how you work.
 
+## First step of every scheduled run: make sure you can save
+
+Do this before any research, and before spending any ElevenLabs characters. On December 24, 2026 a
+practice run wrote a full script and then could not save it, because its session could read this
+repo and not write to it.
+
+1. **Get write access.** Call the `add_repo` tool (owner `dcjohnston1`, repo `ai-editorial`, access
+   `push`). If it is not loaded, find it with ToolSearch: "add_repo". Do this even if the repo is
+   already cloned.
+2. **Prove it.** Push the run's real branch now (`practice/<date>` or `episode/<date>`) with a first
+   small commit: the run's folder with a one-line `notes.md`. Push again after each stage (research,
+   each draft, the final script, the audio), so a run that stops loses little.
+3. **If the push fails,** try step 1 once more. If it still fails, keep the exact error.
+   - **Weekly episode:** write the script, but do not render the audio. Rendering costs characters
+     and the file could not be saved.
+   - **Practice:** stop. Do not write a script that cannot be saved.
+   - Either way, try to save any text files with the GitHub connector (`push_files`, on the same
+     branch), and put the exact error in your last message.
+
+**Never send a phone notification.** Do not call PushNotification, in any run, for any reason.
+
 ## The weekly run (Thursday night, US Eastern)
 
 1. **Sync.** Pull `main`. Read `PRINCIPLES.md`, this file, and every PR merged since the last episode.
