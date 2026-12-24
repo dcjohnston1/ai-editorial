@@ -11,7 +11,8 @@ repo and not write to it.
 
 1. **Get write access.** Call the `add_repo` tool (owner `dcjohnston1`, repo `ai-editorial`, access
    `push`). If it is not loaded, find it with ToolSearch: "add_repo". Do this even if the repo is
-   already cloned.
+   already cloned. **If the session has no `add_repo` tool, that is fine: go to step 2.** Both timers
+   have had this repo attached since December 24, so the push may work without it.
 2. **Prove it.** Push the run's real branch now (`practice/<date>` or `episode/<date>`) with a first
    small commit: the run's folder with a one-line `notes.md`. Push again after each stage (research,
    each draft, the final script, the audio), so a run that stops loses little.
