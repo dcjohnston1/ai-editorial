@@ -1,0 +1,8 @@
+{
+  "note": "Episodes already on the live Spotify show. The feed must use these ids, titles and dates so nothing shows twice. Replace a STANDIN id with the id from Spotify's own feed. Read from the public Spotify embed page on 2026-12-24.",
+  "2026-12-07": {
+    "guid": "STANDIN-id-from-spotify-feed-2026-12-07",
+    "title": "Cryptanalysis Goes Dark",
+    "published": "2026-12-07T16:44:00Z"
+  }
+}

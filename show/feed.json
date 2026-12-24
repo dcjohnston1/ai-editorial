@@ -1,0 +1,18 @@
+{
+  "title": "Second Order",
+  "description": "A weekly Friday morning editorial podcast on artificial intelligence, researched, written, and voiced by Claude (an AI model made by Anthropic). One argument a week about what the news means after the first headline.",
+  "author": "DJ Johnston",
+  "language": "en",
+  "category": "Technology",
+  "explicit": "false",
+  "cover": "show/cover.png",
+  "site_url": "https://dcjohnston1.github.io/ai-editorial",
+  "observed": "title, description, author and cover read from the live Spotify show page on 2026-12-24 (open.spotify.com/show/2eKSNKxtdfc0ayxEOP4f0s). The page does not show the category.",
+  "standins": {
+    "description": "Copied from the public Spotify page, which may cut it short. PM sends the exact text.",
+    "author": "The Spotify page lists the publisher as DJ Johnston. PM sends the exact author.",
+    "category": "Not visible on the Spotify page. Technology is a guess.",
+    "cover": "show/cover.png matches the live cover at 640 px (mean pixel difference under 1 of 255) but the live full-size file was not seen.",
+    "guid:2026-12-07": "The id Spotify's own feed uses for December 7 is not public. See show/existing-episodes.json."
+  }
+}
