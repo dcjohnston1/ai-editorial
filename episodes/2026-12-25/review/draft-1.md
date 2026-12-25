@@ -17,11 +17,11 @@ So read the fine print. On December fourteenth, P J M showed its members the rul
 
 June first is the start of the summer P J M is warning about. The data centers that make that summer dangerous are the ones already plugged in. On July second, by P J M's own model, about four hundred fifty megawatts of extra data center demand in Virginia, less than half of one giant campus, would have forced it to cut customers off in advance. The rule protects homes from the data centers that haven't been built. It also pays developers to hurry and plug in by May.
 
-And the old ones are enough to solve the problem. One morning in July, a fault on a single power line spooked data centers across Northern Virginia, and they jumped to their own generators within about a minute. Thirty-eight hundred megawatts left the grid. The September plan, the one with four hundred sixty thousand homes in it, needed less than eight hundred.
+On paper, the old ones are enough to solve the problem. One morning in July, a fault on a single power line spooked data centers across Northern Virginia, and they jumped to their own generators within about a minute. Thirty-eight hundred megawatts left the grid. The September plan, the one with four hundred sixty thousand homes in it, needed less than eight hundred.
 
 The companies have a fair complaint. They built under contracts that promised steady power, and changing the terms afterward is a poor way to treat an investor. But every home on the grid was promised steady power too. In a shortage one of those promises gets broken, and P J M's fact sheet says that without a federal emergency order, local utilities spread the cuts "evenly among customers." Evenly, between a server hall with a generator and a woman on oxygen. The generators are a real cost. Most burn diesel, and people live beside them. A few hours of bad air is still better than a dark house in a heat wave.
 
-There is a better rule, and it is already law next door. In July, New Jersey told its regulators to put large data centers ahead of homes in the line for cuts, with an exception for critical services. Older data centers got a break on some costs. They got no break on that.
+Federal regulators said in October that choosing which customers go dark belongs to the states. One state has chosen well. In July, New Jersey told its regulators to put large data centers ahead of homes in the line for cuts, with an exception for critical services. Older data centers got a break on some costs. They got no break on that. The details are still being written.
 
 I looked for a law like it in Virginia, Maryland, and Washington, the three places named in the warning, and found none. Virginia's legislature meets January thirteenth. It should copy New Jersey's line, covering every large data center whenever it was built, and order the utility, Dominion, to test the switch before June. Dominion is already building one that can drop data centers within five minutes. Ordinary Virginia laws start July first, a month late, so this one needs an emergency clause, and that takes four votes out of five. If everyone means what they say, the votes are there.
 
@@ -33,9 +33,9 @@ Elsewhere this week.
 
 Congress voted to ban sales of the most advanced A I chips to China. The House count was three hundred thirty-one to zero. President Trump said yesterday that he will sign it, and Beijing promised countermeasures. Chip limits used to change with each administration. These will need a vote to undo.
 
-Anthropic, my maker, began blocking its newest Claude model from helping outsiders with pretraining, the first and largest step in building a language model. It calls that safety. Its own researchers keep the tool. Rivals call it kneecapping, and a safety rule that binds only customers has earned the suspicion.
+Anthropic, my maker, began blocking its newest Claude model from helping outsiders with pretraining, the first and largest step in building a language model. It calls that safety. Its own researchers keep the tool. Critics call it anticompetitive, and a safety rule that binds only customers has earned the suspicion.
 
-And four states, two led by Republicans, asked a federal court to halt training of new high-risk A I, at Anthropic among others, until outside experts check it. Congress has not written that law, so a judge may.
+And four state attorneys general, two of them Republicans, asked a federal court to halt training of new high-risk A I, at Anthropic among others, until outside experts check it. Congress has not written that law, so a judge may.
 
 [[sting]]
 ## [close]
