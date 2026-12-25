@@ -12,7 +12,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Framing lines need sources too: "every", "nobody", "opposite", "first", and ledger "why it matters" lines overreached three times | 2026-12-08 | 2026-12-25 | 3 | rule (PR #20) |
 | The ident template says "Friday", which confuses reviewers of weekday and special runs; say the real weekday | 2026-12-08 | 2026-12-08 | 1 | open |
 | Keep confirmation status consistent: a claim marked unconfirmed in the argument must not appear as settled in the cold open or in a statistic | 2026-12-08 | 2026-12-08 | 1 | open |
-| Compare numbers like for like and use a number only for what it measures (a solving cost is not a reviewing cost; claims are not accepted results; a test of AI agents is not a test of human insiders) | 2026-12-08 | 2026-12-25 | 3 | open |
+| Compare numbers like for like and use a number only for what it measures (a solving cost is not a reviewing cost; claims are not accepted results; a test of AI agents is not a test of human insiders) | 2026-12-08 | 2026-12-25 | 3 | rule (PR #22) |
 | Steelman the strongest objection, usually the incentive one (who pays the checker?), including against Anthropic's own case | 2026-12-08 | 2026-12-25 | 3 | rule (PR #20) |
 | Attach the verdict to a named institution, mechanism, and occasion, the way the benchmark points to an existing instrument and a dated venue | 2026-12-08 | 2026-12-11 | 2 | open |
 | Hold the argument to about 4 minutes; cut catalog detail that the argument does not use | 2026-12-08 | 2026-12-08 | 1 | open |
