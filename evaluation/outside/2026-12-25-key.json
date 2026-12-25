@@ -1,0 +1,18 @@
+{
+ "rubric_version": "1",
+ "key": {
+  "A": {
+   "roles": [
+    "last",
+    "reference"
+   ],
+   "file": "episodes/2026-12-11/script.md"
+  },
+  "B": {
+   "roles": [
+    "this"
+   ],
+   "file": "episodes/2026-12-25/script.md"
+  }
+ }
+}

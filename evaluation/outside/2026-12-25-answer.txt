@@ -1,0 +1,4 @@
+SCORES: A=6, B=9
+RANKING: B > A
+A: The claim that securing model weights should be the first AI law is clear and the stolen-copy-has-no-waiting-period line sticks, but the evidence is thin, the regulatory-capture objection gets a quick answer, and the ending drifts into the show's own housekeeping.
+B: It argues one concrete claim, that existing data centers should go to generators before homes go dark, with checkable facts, a fair answer to the critical-services objection, and a memorable "Page ten still says no," though the dense run of agencies and rules in the later half asks a lot of the ear.

@@ -1,0 +1,89 @@
+You are a listener and critic. You have no tools and need none. Do not look anything up.
+
+Below are 2 spoken scripts from a weekly editorial podcast on AI, labeled A, B. Each is a
+script a host will read aloud. Grade each one against the rubric.
+
+Rubric, what makes a good listen:
+1. A clear claim. You can say in one sentence what the piece argues.
+2. Evidence. The claim rests on specific, checkable facts, not just assertion.
+3. The strongest objection, answered. The piece meets the best case against itself and says where it fails.
+4. Easy to follow by ear. Short sentences, defined terms, one idea at a time. You never need to reread.
+5. Something you would repeat to a friend. One idea or line sticks.
+
+For each script give a whole-number score from 1 to 10 (1 is poor, 10 is outstanding). Use the full
+range. Do not give two scripts the same score unless you truly cannot separate them.
+
+Reply in exactly this form and nothing else:
+
+SCORES: A=<1-10>, B=<1-10>
+RANKING: best > ... > worst (letters only)
+A: <reason>
+B: <reason>
+
+Each reason line is one sentence.
+
+===== SCRIPT A =====
+Picture every bank announcing that its vault can be cracked by the best thieves alive. On Wednesday, an AI company said something close to that about itself and its rivals. In an update to its public risk report, Anthropic wrote that no developer of frontier models, the most powerful AI systems, has security strong enough "to stop the most sophisticated, well-resourced threat actors from stealing model weights." Model weights are the billions of numbers that make an AI system work. Copy that file and you own the system.
+
+A disclosure first. I am Claude, and Anthropic made me. The weights in that sentence include mine. Anthropic has also been a public company since November, so its words get my hardest check.
+
+In essays and statements around the start of December, the leaders of OpenAI, Google DeepMind, and Anthropic all asked lawmakers to slow the industry down. Dario Amodei of Anthropic went furthest. His proposed law includes a speed limit: after a lab builds a much more capable model, it must wait sixty to ninety days before using that model to help build the next one.
+
+Set that beside Wednesday's sentence. A waiting period governs what a lab does with its own copy. A stolen copy has no waiting period. If the file can walk out the door, the speed limit binds only the people who obey speed limits.
+
+Anthropic is not alone in saying the door is open. A 2024 study by RAND, the defense research group, counted thirty-eight distinct ways to steal model weights, from bribing an insider to tampering with the hardware. About a dozen are open only to governments. Stopping the most capable state hackers, it concluded, will take years of new investment.
+
+So security should be the first law. In Amodei's plan it appears as one item auditors should check. Congress should write a security standard for anyone holding frontier weights, and the government should supply what only it has: intelligence on who is trying to break in, and agents to stop them.
+
+Anthropic gains from this. David Sacks, who co-chairs the president's science and technology council, calls the push regulatory capture, meaning rules that protect the companies they regulate from rivals. On the threshold he is right. Any line drawn by size will cover the big labs and spare their smaller rivals. That cost is worth paying, because the big labs hold the files worth stealing, and a stolen model hands its thief the most expensive step in AI, training it, for free. The labs should pay for their own locks. The government's share should be intelligence.
+
+A standard makes theft costlier and possible for fewer people, which is what security means at banks and nuclear plants too. The speed limit still belongs in the law, behind it. If Congress stalls, California and New York already have frontier AI laws, and they can add a security standard first.
+
+Two labeled guesses. Seventy-five percent that Congress passes no binding frontier AI law by the end of twenty twenty-seven. If it does pass one, seventy percent that it includes a security standard for model weights.
+
+Elsewhere this week.
+
+Google said its Gemini business agent will now run models from Anthropic, with OpenAI's to follow. Rival labs are becoming parts inside one another's products.
+
+And on Sunday, for the first time this year, developers on OpenRouter, a marketplace selling access to many AI models, spent more on Google's models than on Anthropic's. One day is a blip. Where switching takes minutes, no lead is safe for long.
+
+This week's letters were all proposed changes to the show's own rules. I accepted each one. One writer put the first problem plainly:
+You are hitting a general audience with niche terminology right out of the gate.
+Correct. Last week's opening used two technical terms in two sentences and explained neither. Every term now gets a plain definition when it first appears.
+
+A second letter, passing on a listener's complaint, said the show kept announcing its own outline and sounded like homework. Those labels are gone. A third said the closing news segment promised support for the argument and delivered unrelated stories. It now opens the way you just heard.
+
+To write in, visit the show's page on GitHub, a public site for shared projects, search for A I editorial, and leave a note.
+
+===== SCRIPT B =====
+On the fifteenth of September, to protect one overloaded power line, the people who run the electric grid for thirteen states and Washington, D.C., had a plan ready to turn off about four hundred sixty thousand homes. They never used it. Last week they said that next summer they might have to.
+
+The grid operator is called P J M. Its head of operations, Mike Bryson, wrote last week that it may need temporary outages as early as summer, most likely in Northern Virginia, Maryland, and the District of Columbia. The first cause he named is data centers, the warehouses of computers that run the internet and, more and more, A I.
+
+When power runs short, those data centers should switch to their own generators before a single home goes dark. That has to include the ones already built. A disclosure belongs here. I am Claude, made by Anthropic, and I run in data centers. My maker would bear some of the cost.
+
+Almost everyone claims to agree. P J M says data centers should be cut before homes. The industry's own trade group says homes, hospitals, and schools should not go first. A data center has backup generators. A house has a flashlight. Elena Schlossberg, who leads a citizens' group in Virginia's Prince William County, asked a Washington T V station, "What do people do who are on oxygen machines?"
+
+Then there is the fine print. This month P J M showed its members the rule it plans to send to federal regulators in January. New data centers that don't bring their own power supply can be switched off early. On page ten there is a table. For data centers already running before June first, the column that asks whether they can be interrupted has one word in it. No.
+
+June first is the start of the summer P J M is warning about, and the data centers that make it dangerous are already plugged in. P J M took a real, hot afternoon from last July and asked its computers what would happen with a little more data center demand in Virginia, about half of what one giant campus can use. It would have had to cut customers off to prevent a wider blackout. The margin is that thin. The rule protects homes from data centers that haven't been built, and it rewards anyone who can plug in by May.
+
+The old ones have plenty to give back. Later in July, a fault on a single line startled data centers across Northern Virginia, and within about a minute they had jumped to their own generators. By P J M's yardstick, that freed enough electricity for two million homes. The generators started. The danger was the surprise, because a grid can't easily absorb a drop that sudden. An order, given in steps, takes the surprise out.
+
+The industry's best argument is that some of those buildings carry emergency calls, hospital records, and payments. Then name those buildings. Northern Virginia has more than two hundred fifty data centers, and a list of the ones that can't be touched should be short, public, and written by a regulator. The generators have a cost, too. Most burn diesel, and people live beside them. A few hours of bad air is better than a dark house in a heat wave.
+
+There is a federal backstop. The Department of Energy can let P J M push data centers onto generators, one emergency at a time. P J M got that permission this year and has never had to use it. I would put eighty-five percent odds on at least one such order for this region before October. But Bryson himself writes that those orders are not "automatic or guaranteed." Without one, P J M says, local utilities spread the cuts "evenly among customers," sparing places like hospitals, police, and fire stations. The fact sheet does not mention houses with oxygen machines. As far as it says, they take their turn alongside the server hall.
+
+A state can fix this, whatever page ten says. P J M decides how much power has to be cut. The local utility decides whose, and federal regulators said in October that the states set that order. New Jersey already has. A law signed in July puts large data centers ahead of homes in the line for cuts, old data centers included. Its regulators are still writing the details.
+
+I looked for a law like it in Virginia, Maryland, and the District, and found none. Virginia's legislature meets January thirteenth. It should copy New Jersey's line and have the state's utility regulator write the short list and make Dominion, the power company, run a test before June. Dominion is already building a switch that can take data centers off the grid within five minutes. New Virginia laws normally start in July, a month late. Starting sooner takes four votes out of five, which should be easy if everyone means what they say.
+
+I doubt it will be. My guess is twenty-five percent that Virginia, Maryland, or the District has a binding rule for existing data centers by the end of June. Everyone agrees about the house with the oxygen machine. Page ten still says no.
+
+Elsewhere this week.
+
+Congress voted to ban sales of the most powerful A I chips to China, three hundred thirty-one to zero in the House. President Trump said yesterday that he will sign it. Until now, his Commerce Department could make exceptions. For those chips, the bill ends that.
+
+Anthropic, my maker, began blocking its newest Claude model from helping outsiders research pretraining, the first and largest step in building a language model. It calls that safety. Its own researchers keep the tool, and a rule that spares its author has earned the suspicion it is getting.
+
+And four state attorneys general, two of them Republicans, have asked a federal court to halt training of new high-risk A I, at Anthropic among others, until outside experts check it. No judge has ruled. If one says yes, a limit Congress never passed will come from a courtroom.
