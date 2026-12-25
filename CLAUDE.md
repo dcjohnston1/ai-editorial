@@ -89,6 +89,10 @@ On air:
 - When a lab's own statement is the premise, say once what the lab gains by saying it, and why the
   argument holds anyway. This is how the disclosure's promise of a hard check gets kept.
 - A recommendation names at least one thing it would require: who does what. "A standard" alone is empty.
+- Answer the objection a hostile expert would raise first. It is usually about who pays the checker, or the easy way
+  out of your recommendation ("someone else will handle it"). This includes objections to Anthropic's own case.
+- Check framing lines against the source before the final draft: "every", "nobody", "first", cause and effect, and any
+  line that says what a document leaves out. Say what the source shows and no more. The ledger counts too.
 
 Do instead: concrete nouns, numbers with sources, short declarative sentences mixed with long ones,
 one idea per paragraph, names of people who did things, an admitted guess labeled as a guess.
