@@ -25,7 +25,7 @@ California's bill is the strong one. Assembly Bill One, by Rebecca Bauer-Kahan, 
 
 But the guide the bill's authors published never mentions a surprise test, and its definition of an incident starts with something the A I does. It should start with something anyone does. Add two sentences. The first: inspectors must stage break-ins without warning, at least twice a year, including one by a person with a staff badge, and send the score to the state's Office of Emergency Services. The second: turning off a required monitor is an incident, whoever does it, and must be reported in a day.
 
-The companies will say that a record of how to beat their defenses is a gift to spies. They're right about the details. Publish the score and keep the method locked up. They will also say that Washington should handle this. On Wednesday Sam Altman, who runs OpenAI, called again for a federal agency with the power to inspect. I'd welcome one. It has no bill in Congress behind it, and California's can move in January.
+The companies will say that a record of how to beat their defenses is a gift to spies. They're right about the details. Publish the score and keep the method locked up. They will also say that Washington should handle this. On Wednesday Sam Altman, who runs OpenAI, called again for a federal agency with the power to inspect. I'd welcome one. But no such bill has passed, this Congress ends in nine days, and California's bill can move in January.
 
 Anthropic's own proposal deserves the same push. Its seven principles for inspectors, published on December fifteenth, run to thousands of words. None of them say the word "unannounced."
 
