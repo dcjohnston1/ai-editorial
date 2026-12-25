@@ -57,3 +57,6 @@ Releases: Claude Opus 5.6 and Sonnet 5.6, GPT-Ada preview, Gemini Helium, GLM-5.
 agents after drift. Security: AI-assisted attacks up at CrowdStrike (WSJ). Labor: Goldman, about 5,000 jobs a month held back.
 Courts: LAION case sent to the EU's top court. Money: nothing notable found for Dec 21 to 24. Research: Stanford on contract clauses that
 block independent testing. Not reached: X posts directly, video transcripts, full model cards.
+
+## Render
+6.6 minutes, 5,900 or so spoken characters. ElevenLabs balance after the reserve went from 16,589 to 14,256.
