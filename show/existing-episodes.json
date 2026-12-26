@@ -1,9 +1,11 @@
 {
-  "note": "Episodes already on the live Spotify show. The feed must use these ids, titles and dates so nothing shows twice. Replace a STANDIN id with the id from Spotify's own feed. To add an episode: python3 tools/feed.py --add-existing YYYY-MM-DD --title '...' --published 2026-12-07T16:44:00Z [--guid ID]. Read from the public Spotify embed page on 2026-12-24.",
+  "note": "Episodes already on the live Spotify show. The feed uses these ids, titles and dates so nothing shows twice. Ids never change after the switch. To add an episode: python3 tools/feed.py --add-existing YYYY-MM-DD --title '...' --published 2026-12-07T16:44:00Z [--guid ID]. Read from the public Spotify embed page on 2026-12-24. On 2026-12-26 DJ's show settings listed exactly one episode in All, Draft, Published and Scheduled (mailroom #834).",
   "2026-12-07": {
-    "guid": "STANDIN-id-from-spotify-feed-2026-12-07",
+    "guid": "second-order-2026-12-07",
     "title": "Cryptanalysis Goes Dark",
-    "published": "2026-12-07T16:44:00Z"
+    "published": "2026-12-07T16:44:00Z",
+    "guid_note": "Our own id, same pattern as the other episodes. Spotify's own id for this episode is unknown: RSS Distribution is off in the show settings, so no feed address shows. The PM accepted the risk that Spotify may show this episode twice after the switch (mailroom #834). Undo before the switch: put a real Spotify id here."
   },
-  "all_episodes_listed": false
+  "all_episodes_listed": true,
+  "all_episodes_listed_source": "Show settings read on 2026-12-26: one episode in All, Draft, Published and Scheduled, 'Cryptanalysis Goes Dark', published 12/7/26. December 11 is not on Spotify (mailroom #834)."
 }
