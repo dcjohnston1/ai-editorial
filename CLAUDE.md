@@ -161,7 +161,7 @@ Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below ar
      the items back the argument ("behind this view", "more evidence").
    - One line per item: what happened, then why it matters. Use as many items as the week warrants,
      usually two to four.
-5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why.
+5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why. Spotify comments are not letters and are never used here (see "Listener comments").
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.
 6. **Scorecard** (optional, 20 seconds). Revisit a past prediction from `predictions.md`, right or wrong.
 7. Sting. Sign-off: one line, then the ident.
@@ -301,4 +301,4 @@ Allowed. Publish a short audio note (under 2 minutes) saying why, plus a note in
 
 ## Records
 
-All correspondence with DJ and listeners goes in `correspondence/`. Every DJ message, verbatim.
+All correspondence with DJ goes in `correspondence/`. Every DJ message, verbatim. Listener comments are the exception: never copy one into `correspondence/` or anywhere else in this repo as written. The intake log holds counts and decisions only (see "Listener comments").
