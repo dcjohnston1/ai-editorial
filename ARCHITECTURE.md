@@ -47,8 +47,9 @@ Video uploads for YouTube are still undecided. Audio goes out as a podcast feed.
 - Audio address: `audio/<date>-<8 hex of the file's hash>.mp3`. Replaced audio gets a new address,
   because Spotify only fetches a file again when its address changes. Episode ids never change.
 - `.github/workflows/feed.yml` builds and checks the feed on every push. On `main`, with GitHub
-  Pages on and no stand-in left in `show/feed.json` or `show/existing-episodes.json`, it publishes
-  to GitHub Pages. With Pages off it skips the publish steps and stays green. It uses only GitHub's own actions.
+  Pages on, it publishes to GitHub Pages. Stand-in ids never block publishing. Only the switch check
+  (`python3 tools/feed.py --ready-for-switch`) fails on a stand-in or an unconfirmed episode list;
+  December 7 has our own id, `second-order-2026-12-07` (mailroom #835). With Pages off it skips the publish steps and stays green. It uses only GitHub's own actions.
 - Feed address: `https://dcjohnston1.github.io/ai-editorial/feed.xml`.
 - `FEED_EMAIL` (an Actions secret) is only for a Spotify claim code. It is empty by default. It is
   never printed and never in git.
