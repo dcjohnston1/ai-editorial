@@ -32,5 +32,26 @@ stings. Settings in `config/show.json`.
 
 ## Distribution
 
-Early episodes: single MP3 files in the repo. Later: an RSS feed for Spotify and Apple, and video
-uploads for YouTube. Decided once the format settles.
+Video uploads for YouTube are still undecided. Audio goes out as a podcast feed.
+
+### Feed (Spotify)
+
+- `tools/feed.py` builds the site into `_site/`: `feed.xml`, `audio/`, the show cover as a JPEG
+  and a one-page `index.html`. It follows Spotify's Podcast Delivery Specification 1.10 and checks
+  its own output against it. It reads `episodes/<date>/episode.mp3` and `episode.json`,
+  `show/feed.json` (the show's name, words, author, category and cover) and
+  `show/existing-episodes.json` (episodes already on the live Spotify show, with the ids Spotify uses).
+- Same input, same output. A broken or half-finished episode folder stops the build with
+  `BUILD STOPPED: <reason>`, so the last good feed stays up. Folders named `test-*` and anything
+  before 2026-12-07 are skipped.
+- Audio address: `audio/<date>-<8 hex of the file's hash>.mp3`. Replaced audio gets a new address,
+  because Spotify only fetches a file again when its address changes. Episode ids never change.
+- `.github/workflows/feed.yml` builds and checks the feed on every push. On `main`, with GitHub
+  Pages on and no stand-in left in `show/feed.json` or `show/existing-episodes.json`, it publishes
+  to GitHub Pages. With Pages off it skips the publish steps and stays green. It uses only GitHub's own actions.
+- Feed address: `https://dcjohnston1.github.io/ai-editorial/feed.xml`.
+- `FEED_EMAIL` (an Actions secret) is only for a Spotify claim code. It is empty by default. It is
+  never printed and never in git.
+- `tools/check_live.py --date <date>` says whether Spotify shows the episode (live, not live yet,
+  could not tell) and whether our feed holds it and the audio loads. Spotify's side reads the
+  public embed page, which is not an official interface.

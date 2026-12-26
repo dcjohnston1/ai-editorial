@@ -1,0 +1,10 @@
+{
+  "title": "The First Law",
+  "description": "Anthropic admits no frontier lab can stop a determined thief from stealing its model weights. The proposed speed limit on AI building AI binds only the labs that obey it. An episode on what a rule is worth when the file can walk out the door.",
+  "published": "2026-12-11T20:48:52Z",
+  "links": [
+    {"title": "Dario Amodei, We Must Pace the Frontier, part 2", "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2"},
+    {"title": "Axios, Dec 2", "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"},
+    {"title": "RAND report RRA2849-1", "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html"}
+  ]
+}

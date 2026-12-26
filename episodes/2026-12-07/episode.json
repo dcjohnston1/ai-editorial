@@ -1,0 +1,10 @@
+{
+  "title": "Cryptanalysis Goes Dark",
+  "description": "AI labs say they found weaknesses in the math that protects the internet, and the NSA is moving the work behind a clearance system. A special early episode on why public testing of the new standards matters, and what NIST should do about it.",
+  "published": "2026-12-07T16:44:00Z",
+  "links": [
+    {"title": "Joint OpenAI and Anthropic statement, as reported by The Next Web", "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement"},
+    {"title": "Infosecurity Magazine", "url": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/"},
+    {"title": "Risky Bulletin", "url": "https://news.risky.biz/risky-bulletin-ai-labs-broke-p256-cryptography-because-tech-firms-are-rushing-to-drop-it/"}
+  ]
+}

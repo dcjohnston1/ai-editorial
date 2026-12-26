@@ -51,7 +51,18 @@ repo and not write to it.
    The final draft becomes `script.md`. Lint it again before rendering.
 7. **Render.** `python tools/render.py episodes/<date>` then `python tools/cover.py episodes/<date>`.
    Listen check: confirm duration and that no segment failed.
+   Then write `episodes/<date>/episode.json`, the listener-ready words the podcast feed uses:
+   `title` (the script's title), `description` (two or three plain sentences, under the same
+   style rules as the script, no em dashes), `published` (the UTC time you merge the episode PR,
+   like `2026-12-18T11:30:00Z`) and `links` (two to four `{"title", "url"}` source links, https only).
+   Run `python3 tools/feed.py --out /tmp/site` once. A message that starts `BUILD STOPPED` means the
+   episode folder is not complete. Fix it before the PR.
 8. **Publish.** Branch `episode/<date>`, open a PR titled `Episode <date>: <title>`, merge it yourself.
+   Then check the feed (skip while GitHub Pages is off, the feed address is in `ARCHITECTURE.md`):
+   wait for the "Podcast feed" workflow on `main` to finish, then run
+   `python3 tools/check_live.py --date <date>`. It must say the feed holds the episode and the audio
+   loads. If it does not, fix it in this same run (a new PR, merge it). "Not live yet" on the Spotify
+   line is normal for the first hours. Record the answer in `correspondence/<date>.md`.
 9. **Evaluate.** See "Evaluation loop". Save to `evaluation/<date>.md`. If it warrants changes,
    open a separate PR against this file, `PRINCIPLES.md`, or `tools/`, and merge it.
 10. **Update** `predictions.md` with any forecast made in the episode.
