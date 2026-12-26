@@ -2,3 +2,5 @@ date,type,final_review_score,rounds_used,gaps_large,gaps_medium,gaps_small,rubri
 2026-12-07,episode,,,1,3,1,1,6,,,graded
 2026-12-08,practice,8,3,,,,,,,,
 2026-12-11,episode,7,3,2,2,1,1,8,better,same,graded
+2026-12-25,episode,8,3,1,3,2,1,9,better,better,graded
+2026-12-25,practice,8,3,,,,,,,,
