@@ -11,7 +11,7 @@ Approved by DJ on 2026-12-07.
 - **Environment:** a dedicated personal cloud environment named `ai-editorial`, separate from DJ's
   other work. Network: unrestricted (research reads arbitrary news sites, papers, and transcripts; approved 2026-12-07). The ElevenLabs key is
   stored as an environment network secret, injected by the proxy, never written to the repo.
-- **Schedule:** Thursday 8:47pm US Eastern (scheduled task "Second Order weekly episode"), so the episode is merged before Friday morning. Push notification to DJ when each run finishes.
+- **Schedule:** Thursday 2:47pm US Eastern (scheduled task "Second Order weekly episode"), so Spotify has the hours before Friday morning to pick up the episode. No run sends a push notification.
 - **Practice schedule:** weekdays 7:37am US Eastern (scheduled task "Second Order daily practice"),
   text only, no ElevenLabs use, no push notification.
 - **Agents per run:** the host, plus fresh picker and reviewer agents (see "Draft and review loop" in
@@ -50,6 +50,8 @@ Video uploads for YouTube are still undecided. Audio goes out as a podcast feed.
   Pages on, it publishes to GitHub Pages. Stand-in ids never block publishing. Only the switch check
   (`python3 tools/feed.py --ready-for-switch`) fails on a stand-in or an unconfirmed episode list;
   December 7 has our own id, `second-order-2026-12-07` (mailroom #835). With Pages off it skips the publish steps and stays green. It uses only GitHub's own actions.
+- Spotify redirect: DJ pressed "Redirect" in Spotify on Dec 26, 2026, with no error. Spotify may take up to 7 days. It is not yet seen working.
+  From now on, the ids, titles and dates of the three episodes in the feed never change, and no episode is taken out.
 - Feed address: `https://dcjohnston1.github.io/ai-editorial/feed.xml`.
 - `FEED_EMAIL` (an Actions secret) is only for a Spotify claim code. It is empty by default. It is
   never printed and never in git.
