@@ -7,12 +7,15 @@
   "explicit": "false",
   "cover": "show/cover.png",
   "site_url": "https://dcjohnston1.github.io/ai-editorial",
-  "observed": "title, description, author and cover read from the live Spotify show page on 2026-12-24 (open.spotify.com/show/2eKSNKxtdfc0ayxEOP4f0s). The page does not show the category.",
+  "observed": "title, description, author and cover read from the live Spotify show page on 2026-12-24 (open.spotify.com/show/2eKSNKxtdfc0ayxEOP4f0s); description length and creator name confirmed in the show settings on 2026-12-25 (mailroom #808).",
   "standins": {
-    "description": "Copied from the public Spotify page, which may cut it short. PM sends the exact text.",
-    "author": "The Spotify page lists the publisher as DJ Johnston. PM sends the exact author.",
-    "category": "Not visible on the Spotify page. Technology is a guess.",
-    "cover": "show/cover.png matches the live cover at 640 px (mean pixel difference under 1 of 255) but the live full-size file was not seen.",
     "guid:2026-12-07": "The id Spotify's own feed uses for December 7 is not public. See show/existing-episodes.json."
+  },
+  "settled": {
+    "description": "216 characters, matches the Spotify settings (PM, #811).",
+    "author": "DJ Johnston, as in the Spotify settings (#808). Whether to change it is DJ's call.",
+    "category": "Technology and English, decided by the PM (#811).",
+    "explicit": "No, as in the Spotify settings.",
+    "cover": "show/cover.png matches the live cover at 640 px. Good enough to publish (PM, #811)."
   }
 }

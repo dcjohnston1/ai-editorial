@@ -1,7 +1,8 @@
 """Build the podcast site: feed.xml, audio, show cover and a one-page index.html.
 
 Usage:
-    python3 tools/feed.py [--out _site] [--final]
+    python3 tools/feed.py [--out _site] [--ready-for-switch]
+    python3 tools/feed.py --add-existing YYYY-MM-DD --title T --published 2026-12-07T16:44:00Z [--guid ID]
 
 Reads episodes/<YYYY-MM-DD>/ (episode.mp3 and episode.json), show/feed.json and
 show/existing-episodes.json. Writes <out>/feed.xml, <out>/audio/, <out>/cover-<hash>.jpg,
@@ -13,8 +14,12 @@ Rules (see ARCHITECTURE.md, "Feed"):
   so the last good feed stays up.
 - Folders named test-* and folders before 2026-12-07 are skipped. Everything else
   that is named YYYY-MM-DD is an episode and must be complete.
-- --final also refuses to build while show/feed.json lists stand-ins or an episode id
-  still starts with STANDIN. The publish step of the workflow uses --final.
+- Publishing at our own address changes nothing on Spotify, so a stand-in id does not stop it.
+  Only a broken episode does.
+- --ready-for-switch (alias --final) is the separate check run before anyone touches Spotify's
+  "Redirect". It fails while show/feed.json lists a stand-in, an episode id still starts with
+  STANDIN, or show/existing-episodes.json does not say all_episodes_listed is true.
+- --add-existing adds an episode already on the live show to show/existing-episodes.json.
 - The audio address is audio/<date>-<first 8 hex of the file's sha256>.mp3. If the audio is
   ever replaced, its address changes. Spotify only re-downloads a file whose address changes.
 - FEED_EMAIL (environment, optional): written as itunes:owner only when set. It is never
@@ -363,9 +368,11 @@ def build(out, final=False, quiet=False):
     standins = sorted(show.get("standins") or {})
     if final:
         left = standins + [f"guid:{k}" for k, v in registry.items() if str(v.get("guid", "")).startswith("STANDIN")]
+        if load_json(ROOT / "show" / "existing-episodes.json").get("all_episodes_listed") is not True:
+            left.append("all_episodes_listed (nobody has confirmed the live show has no other episode)")
         left = sorted(set(left))
         if left:
-            raise BuildError("not final. These stand-ins are still in the repo, so nothing may publish: "
+            raise BuildError("NOT READY FOR THE SPOTIFY SWITCH. Still open: "
                              + ", ".join(left) + ". See show/feed.json and show/existing-episodes.json.")
     dirs = episode_dirs()
     if not dirs:
@@ -393,16 +400,37 @@ def build(out, final=False, quiet=False):
         print(f"feed ok: {n} episodes, address {site}/feed.xml")
         print(f"cover: {cover} ({(out / cover).stat().st_size // 1024} KB)")
         print(f"owner email in feed: {'yes' if email_addr else 'no'}")
-        print(f"stand-ins left: {', '.join(standins) or 'none'}" + ("" if final or not standins else "  (publish is refused)"))
+        print(f"stand-ins left: {', '.join(standins) or 'none'}" + ("" if final or not standins else "  (publishing is fine; the switch check will fail)"))
     return out
+
+
+def add_existing(a):
+    if not DATE_RE.match(a.add_existing) or not a.title or not a.published:
+        raise BuildError("--add-existing needs DATE (YYYY-MM-DD), --title and --published (2026-12-07T16:44:00Z)")
+    parse_time(a.published, "--published")
+    p = ROOT / "show" / "existing-episodes.json"
+    reg = load_json(p)
+    if a.add_existing in reg:
+        raise BuildError(f"{a.add_existing} is already listed. Edit {p.relative_to(ROOT)} by hand to change it.")
+    reg[a.add_existing] = {"guid": a.guid or f"STANDIN-id-from-spotify-feed-{a.add_existing}",
+                           "title": a.title, "published": a.published}
+    p.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"added {a.add_existing}. The build now needs episodes/{a.add_existing}/ with the same title and date.")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "_site"))
-    ap.add_argument("--final", action="store_true", help="refuse while any stand-in is left")
+    ap.add_argument("--ready-for-switch", "--final", dest="final", action="store_true",
+                    help="fail while any stand-in id is left or the live show may hold an unlisted episode")
+    ap.add_argument("--add-existing", metavar="DATE", help="add an episode already on the live show, then exit")
+    ap.add_argument("--title")
+    ap.add_argument("--published")
+    ap.add_argument("--guid", help="Spotify's own id; omit while unknown")
     a = ap.parse_args()
     try:
+        if a.add_existing:
+            return add_existing(a)
         build(Path(a.out), a.final)
     except BuildError as e:
         print(f"BUILD STOPPED: {e}", file=sys.stderr)

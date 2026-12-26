@@ -1,7 +1,8 @@
 name: Podcast feed
 
 # Builds the feed on every push and checks it. On main, and only when GitHub Pages is turned on
-# and no stand-in is left, it also publishes the site. With Pages off the publish steps are
+# it also publishes the site. Stand-in ids do not block publishing: it changes nothing on Spotify.
+# The separate check before the Spotify switch is: python3 tools/feed.py --ready-for-switch. With Pages off the publish steps are
 # skipped and the run stays green. Only GitHub's own actions are used.
 on:
   push:
@@ -49,7 +50,7 @@ jobs:
             echo "publish=false" >> "$GITHUB_OUTPUT"
             echo "Publish skipped: not main, or GitHub Pages is not turned on."
           fi
-      - name: Final build (refuses while any stand-in is left)
+      - name: Final build (a broken episode still stops it; stand-in ids do not)
         if: steps.decide.outputs.publish == 'true'
         env:
           FEED_EMAIL: ${{ secrets.FEED_EMAIL }}
@@ -60,7 +61,7 @@ jobs:
             echo "Pages serves $PAGES_BASE but show/feed.json says $want. The feed address must not change by accident." >&2
             exit 1
           fi
-          python3 tools/feed.py --final --out _site
+          python3 tools/feed.py --out _site
       - uses: actions/upload-pages-artifact@v3
         if: steps.decide.outputs.publish == 'true'
         with:
