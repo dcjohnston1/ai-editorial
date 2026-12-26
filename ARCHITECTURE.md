@@ -50,7 +50,7 @@ Video uploads for YouTube are still undecided. Audio goes out as a podcast feed.
   Pages on, it publishes to GitHub Pages. Stand-in ids never block publishing. Only the switch check
   (`python3 tools/feed.py --ready-for-switch`) fails on a stand-in or an unconfirmed episode list;
   December 7 has our own id, `second-order-2026-12-07` (mailroom #835). With Pages off it skips the publish steps and stays green. It uses only GitHub's own actions.
-- Spotify redirect: DJ pressed "Redirect" in Spotify on Dec 26, 2026, with no error. Spotify may take up to 7 days. It is not yet seen working.
+- Spotify redirect: the front door pressed "Redirect" in Spotify on Dec 26, 2026, after DJ's yes, with no error. All three episodes were seen in the Spotify app on Dec 26, December 7 once. A new episode arriving by itself is not proven yet; the Dec 31 run is the first test.
   From now on, the ids, titles and dates of the three episodes in the feed never change, and no episode is taken out.
 - Feed address: `https://dcjohnston1.github.io/ai-editorial/feed.xml`.
 - `FEED_EMAIL` (an Actions secret) is only for a Spotify claim code. It is empty by default. It is
