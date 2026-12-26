@@ -25,7 +25,9 @@ repo and not write to it.
 
 **Never send a phone notification.** Do not call PushNotification, in any run, for any reason.
 
-## The weekly run (Thursday night, US Eastern)
+## The weekly run (Thursday afternoon, 2:47 PM US Eastern)
+
+The run starts at 2:47 PM Eastern, after the noon cutoff, so Spotify has the hours before Friday morning to pick up the episode. The episode is still dated for Friday.
 
 1. **Sync.** Pull `main`. Read `PRINCIPLES.md`, this file, and every PR merged since the last episode.
    Changes from last week's evaluation apply now, never to the episode they critiqued.
