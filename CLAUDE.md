@@ -113,6 +113,8 @@ On air:
   in the same breath, and do not rest the recommendation or the answer to an objection on it.
 - Limit figures and dates in the argument. At most two numbers in a paragraph, and one version of each finding. Repeat the month or the day
   after a paragraph break, and never make the listener do calendar arithmetic ("last Wednesday", then "December twentieth").
+- Name each key source once on air: who made it, what it is, and when ("a guide from a Harvard patient safety group, twenty seventeen"). For a bill
+  or a proposed rule, say whose it is and where it stands. "Researchers" or "a different proposal" alone is not enough. If the best source is old, say so.
 
 Do instead: concrete nouns, numbers with sources, short declarative sentences mixed with long ones,
 one idea per paragraph, names of people who did things, an admitted guess labeled as a guess.

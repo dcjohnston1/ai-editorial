@@ -19,7 +19,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Never introduce the objection by name or with a rhetorical question ("The best objection is... why should a person bother?") | 2026-12-08 | 2026-12-08 | 1 | open |
 | Hostile-check any example added late in revision; it can cut against the thesis (OAEP proof had been read) | 2026-12-08 | 2026-12-08 | 1 | open |
 | Aim forecasts where the action is: a remedy aimed at a body the show predicts will not act needs a forecast for the fallback, and a conditional forecast may never resolve | 2026-12-11 | 2026-12-11 | 1 | open |
-| Give each key source its title, outlet, and date once on air (the essay, the report, the law), the way the benchmark names the lecture and the date; for a bill, its number and status | 2026-12-11 | 2026-12-28 | 3 | open |
+| Give each key source its title, outlet, and date once on air (the essay, the report, the law), the way the benchmark names the lecture and the date; for a bill, its number and status | 2026-12-11 | 2026-12-28 | 3 | rule (PR #31) |
 | Letters: give a reason for each decision; accepting every letter with one-word reasons reads above Agreeableness 3 | 2026-12-11 | 2026-12-11 | 1 | open |
 | When the party at fault and the body that can fix it are different, say in one plain sentence who controls what, and land the last line on the body that can act | 2026-12-25 | 2026-12-25 | 1 | open |
 | When a party's words and its own document conflict, give its reason or say it gave none | 2026-12-25 | 2026-12-25 | 1 | open |
