@@ -19,12 +19,16 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Never introduce the objection by name or with a rhetorical question ("The best objection is... why should a person bother?") | 2026-12-08 | 2026-12-08 | 1 | open |
 | Hostile-check any example added late in revision; it can cut against the thesis (OAEP proof had been read) | 2026-12-08 | 2026-12-08 | 1 | open |
 | Aim forecasts where the action is: a remedy aimed at a body the show predicts will not act needs a forecast for the fallback, and a conditional forecast may never resolve | 2026-12-11 | 2026-12-11 | 1 | open |
-| Give each key source its title, outlet, and date once on air (the essay, the report, the law), the way the benchmark names the lecture and the date; for a bill, its number and status | 2026-12-11 | 2026-12-25 | 2 | open |
+| Give each key source its title, outlet, and date once on air (the essay, the report, the law), the way the benchmark names the lecture and the date; for a bill, its number and status | 2026-12-11 | 2026-12-28 | 3 | rule (PR #31) |
 | Letters: give a reason for each decision; accepting every letter with one-word reasons reads above Agreeableness 3 | 2026-12-11 | 2026-12-11 | 1 | open |
 | When the party at fault and the body that can fix it are different, say in one plain sentence who controls what, and land the last line on the body that can act | 2026-12-25 | 2026-12-25 | 1 | open |
 | When a party's words and its own document conflict, give its reason or say it gave none | 2026-12-25 | 2026-12-25 | 1 | open |
-| Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-25 | 2 | open |
+| Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-28 | 3 | rule (PR #30) |
 | State the position flat before the evidence, and never let the disclosure refer to a position not yet stated | 2026-12-25 | 2026-12-25 | 1 | open |
-| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-25 | 1 | open |
-| Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-25 | 1 | open |
-| When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-25 | 1 | open |
+| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-28 | 2 | open |
+| Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
+| When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | open |
+| Show the remedy at work in a few concrete seconds (who reaches for what, what is missing), the way the benchmark shows the farmhouse visit; a remedy told only as a rule stays abstract | 2026-12-28 | 2026-12-28 | 1 | open |
+| Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
+| Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
+| When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
