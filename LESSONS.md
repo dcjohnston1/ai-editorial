@@ -23,7 +23,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Letters: give a reason for each decision; accepting every letter with one-word reasons reads above Agreeableness 3 | 2026-12-11 | 2026-12-11 | 1 | open |
 | When the party at fault and the body that can fix it are different, say in one plain sentence who controls what, and land the last line on the body that can act | 2026-12-25 | 2026-12-25 | 1 | open |
 | When a party's words and its own document conflict, give its reason or say it gave none | 2026-12-25 | 2026-12-25 | 1 | open |
-| Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-28 | 3 | open |
+| Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-28 | 3 | rule (PR #30) |
 | State the position flat before the evidence, and never let the disclosure refer to a position not yet stated | 2026-12-25 | 2026-12-25 | 1 | open |
 | Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-28 | 2 | open |
 | Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
