@@ -31,7 +31,7 @@ The run starts at 2:47 PM Eastern, after the noon cutoff, so Spotify has the hou
 
 1. **Sync.** Pull `main`. Read `PRINCIPLES.md`, this file, and every PR merged since the last episode.
    Changes from last week's evaluation apply now, never to the episode they critiqued.
-2. **Intake, then freeze.** Apply "Cutoff and freeze" below. Decide every PR and letter that made
+2. **Intake, then freeze.** Apply "Cutoff and freeze" below. DJ's notes are already decided by now (see "DJ's notes"); read the practice reports in `practice/*/final.md` since the last episode first. Decide every PR and letter that made
    the cutoff before any research starts. Merge or close each PR with a comment that gives the reason.
    Read the `waiting` rows in `feedback/comments.md` (see "Listener comments") and decide each one. No
    `waiting` rows, or no file, means move on. Log every decision, comment decisions included, in
@@ -275,7 +275,7 @@ spends ElevenLabs characters: skip `tools/budget.py` and aim for 800 to 1,000 sp
 forecasts do not go in `predictions.md`. If `practice/<date>/` already exists, use `practice/<date>-2/`. On Thursday, rule PRs from practice must merge before the noon cutoff
 or wait for the following week. Each practice run adds its own row to `evaluation/scorecard.csv` (date, type `practice`, final
 review score, rounds used; every other column blank) in that same PR and runs
-`python3 tools/check_scorecard.py` first. It makes no extra agent calls. Practice scripts are not reused as the Friday episode; the Friday
+`python3 tools/check_scorecard.py` first. It makes no extra agent calls. Before it writes, it decides any open note from DJ (see "DJ's notes"), and its `final.md` ends with the "Accepted notes applied" section. Practice scripts are not reused as the Friday episode; the Friday
 run starts its own research.
 
 ## Outside grade (weekly, after the episode is published)
@@ -309,6 +309,25 @@ change to this file or `PRINCIPLES.md` or the tools, open a PR, and merge it. It
   merged. The episode is made under one fixed set of rules.
 - After the episode merges, the host's self-evaluation PR may merge. It applies the following week.
 - If DJ asks for an episode outside the schedule, the cutoff is the moment of his request.
+- **DJ's notes are the exception to waiting** (DJ, Dec 28, 2026: "I propose it should immediately consider suggestions so it can practice implementing them in its practice runs leading up to Thursday"). See "DJ's notes" below. Listener pull requests and Spotify comments keep the timing above.
+
+## DJ's notes
+
+DJ's own notes on an episode or a practice script, once they are in a pull request or a letter, are decided at
+the **next run of any kind**, weekday practice included. Do it before that run starts writing, not at Thursday intake.
+
+- **Decide each note on its own,** by "Reviewing pull requests": take it, take it changed, or decline it, with a
+  public reason for each. Keep notes as guidance, not hard rules, unless DJ says a note is a rule. "No" is a fine answer.
+- **Merge or close the pull request** in that run, only with its checks passing, and log each decision in
+  `correspondence/YYYY-MM-DD.md` with DJ's words verbatim and dated.
+- **Thursday's noon cutoff and the freeze are unchanged.** A note that arrives after noon Thursday waits until the
+  episode is out. Between intake and publication, nothing merges.
+- **Practice runs report their use of accepted notes.** Add a short section to that day's `final.md`, "Accepted notes
+  applied": one line per note accepted since the last report, saying where the script applied it, or why it did not
+  fit that day. The next report starts from the notes accepted after this one. Thursday's episode run reads every
+  practice report since the last episode first, before it writes.
+- **Isolation is unchanged.** The report never goes to the picker, the reviewer or the outside grader, and neither do
+  the accepted notes as notes. The writer applies them in the draft, as with any other rule.
 
 ## Listener comments
 
