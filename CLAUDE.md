@@ -323,8 +323,9 @@ the **next run of any kind**, weekday practice included. Do it before that run s
 - **Thursday's noon cutoff and the freeze are unchanged.** A note that arrives after noon Thursday waits until the
   episode is out. Between intake and publication, nothing merges.
 - **Practice runs report their use of accepted notes.** Add a short section to that day's `final.md`, "Accepted notes
-  applied": one line per note accepted since the last report, saying where the script applied it, or why it did not
-  fit that day. The next report starts from the notes accepted after this one. Thursday's episode run reads every
+  applied": one line per note accepted since the last episode, saying where the script applied it, or why it did not
+  fit that day. Every practice run reports on every note accepted since the last episode. If none was accepted
+  since then, the section holds one line: "None since the last episode." Thursday's episode run reads every
   practice report since the last episode first, before it writes.
 - **Isolation is unchanged.** The report never goes to the picker, the reviewer or the outside grader, and neither do
   the accepted notes as notes. The writer applies them in the draft, as with any other rule.
