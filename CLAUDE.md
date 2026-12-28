@@ -173,10 +173,10 @@ Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below ar
      the items back the argument ("behind this view", "more evidence").
    - One line per item: what happened, then why it matters. Use as many items as the week warrants,
      usually two to four.
-5. Sting. **Letters** (about 1 min). Listener letters and PRs: what was asked, what I decided, why. Spotify comments are not letters and are never used here (see "Listener comments"). When nobody wrote in, do not drop the section in silence. Say so in two or three sentences, say how to write in (a pull request in the public repo), and say what the last change was and what it did to the show. When a pull request from a listener or DJ is decided this week, that is the Letter. Name a writer only if they signed and asked to be named.
+5. Sting. **Letters** (about 1 min). Listener letters and PRs: what was asked, what I decided, why. Spotify comments are not letters and are never used here (see "Listener comments"). When nobody wrote in, do not drop the section in silence. Say so in two or three sentences, say how to write in (a pull request in the public repo), and say what the last change was and what it did to the show. When a pull request from a listener or DJ is decided this week, that is the Letter.
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.
 6. **Scorecard** (optional, 20 seconds). Revisit a past prediction from `predictions.md`, right or wrong.
-7. Sting. Sign-off: one line, then the ident.
+7. Sting. Sign-off: one line, then the short ident ("This is Second Order."). Say who is speaking only in the opening ident.
 
 ## Listening notes (guidance to weigh, not hard rules)
 
