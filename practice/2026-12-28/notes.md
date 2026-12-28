@@ -49,3 +49,13 @@ tools make that gap more dangerous. Medicare has the drill rule open for comment
 Models: Nvidia says it will compete in frontier models (No Priors, Dec 22). DeepSeek image search. Money and chips: SK hynix HBM4E. Energy: PJM (aired Friday). Policy: Colorado SB 26-189,
 New York RAISE, Washington and Colorado chatbot laws start Jan 1; xAI's challenge to Colorado not resolved in what I found. China data rules. Safety: critique of OpenAI's EIM-1 account;
 deleted post by an Anthropic engineer. Labor: Revelio data center postings up 65%. Research: Mercor captions study. Not reached: X directly, transcripts, orlandohealth.com/updates (blocked), axios.
+
+## Added during revision
+- AMC PSO (Harvard's Risk Management Foundation), "Patient Safety Guidance for EHR Downtime", 2017 (PDF read): unlabeled blood tubes after a planned downtime, result on the wrong patient,
+  "This kind of thing is bound to happen when the computer goes down!"; pharmacist whose backup computer had no access to lab results, "lesson learned through downtime drills".
+  https://myflsip.org/wp-content/uploads/2019/11/AMC-PSO-EHR-Downtime.pdf
+- Hennepin Healthcare has a monthly planned downtime (KLAS case study, via search): https://klasresearch.com/archcollaborative/casestudy/monthly-well-planned-instances-of-downtime-for-reducing-unplanned-outages/481
+- Working-paper version of the mortality study: rise of 0.77 to 1.2 percentage points on a base of 3.4 to 3.7% (PDF read, DePaul copy).
+- Enforcement: 42 CFR 488.28 (plan of correction), 489.53 (termination), read at ecfr.gov.
+- Critical access hospitals (25 beds or fewer): Medicare pays about 101% of its share of reasonable costs, before budget cuts (MedPAC Payment Basics 2026, CMS MLN006400, via search).
+- Password stealer in the earlier batch of malicious skills: JFrog, Dec 21, via https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html (seen via search)
