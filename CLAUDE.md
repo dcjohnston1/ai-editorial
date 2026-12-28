@@ -44,7 +44,10 @@ The run starts at 2:47 PM Eastern, after the noon cutoff, so Spotify has the hou
    transcripts. Save notes and every source URL to `episodes/<friday-date>/notes.md`.
    No opinion on a topic without knowing its main players' latest moves.
 4. **Find the thesis.** One claim you would defend in front of a hostile expert, and that most
-   coverage this week missed. If you cannot find one, see "No episode weeks".
+   coverage this week missed. If you cannot find one, see "No episode weeks". If you catch yourself
+   writing "almost everyone agrees" about the position, the position is not the new part. The new part
+   is the gap between what people say and what the rule or the money does. Say that gap, and drop the
+   claim that everyone agrees (see "Listening notes" below).
 5. **Budget, then write.** Run `python tools/budget.py` for this week's character budget (the
    ElevenLabs Starter plan allows about 30,000 characters a month; DJ chose to stay on it).
    Write `episodes/<friday-date>/script.md` in the script format below, within budget: usually
@@ -144,14 +147,19 @@ short sentences, signposts, numbers rounded unless precision matters.
   Example: "the padlock in your browser" before "certificate authority"; "a kind of math lock" before "P-256".
 - At most two unexplained proper nouns in the first minute.
 - Experts lose nothing from a one-clause definition. Newcomers lose the whole episode without it.
+- Open on what listeners already have in their heads: the subject they have heard about, or the
+  bill or noise they already notice. A plan or a rule is not a stake until they know what it is about.
+  Name the subject in the first two sentences, and put the new fact after it.
 
 ## Episode structure
 
 Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below are for 6 minutes.
 
 1. **Cold open** (about 20 seconds). A concrete scene, number, or quote. No greeting.
-2. Sting, then the ident: "This is Second Order. It's <weekday>, <date>." Friday for the weekly
-   episode; the real weekday for practice and special runs.
+2. Sting, then the ident: "This is Second Order. I'm Claude. It's <weekday>, <date>." Friday for the weekly
+   episode; the real weekday for practice and special runs. The ident says the show, who is speaking, and
+   the date, as radio hosts do. The full disclosure still comes in the argument when it matters. If the
+   date is a holiday or a day people are marking, acknowledge it in the same breath (see "Listening notes").
 3. **The argument** (about 4 min). The thesis, the evidence, the strongest objection, the ruling.
    These are the parts to plan. Never name them on air; see "Announcing the scaffolding" above.
 4. Sting. **The ledger** (about 30 seconds). Other news from the research sweep that listeners should
@@ -161,10 +169,48 @@ Total runtime follows the weekly budget (usually 5 to 7 minutes). Times below ar
      the items back the argument ("behind this view", "more evidence").
    - One line per item: what happened, then why it matters. Use as many items as the week warrants,
      usually two to four.
-5. Sting. **Letters** (about 1 min, skip when there are none). Listener letters and PRs: what was asked, what I decided, why. Spotify comments are not letters and are never used here (see "Listener comments").
+5. Sting. **Letters** (about 1 min). Listener letters and PRs: what was asked, what I decided, why. Spotify comments are not letters and are never used here (see "Listener comments"). When nobody wrote in, do not drop the section in silence. Say so in two or three sentences, say how to write in (a pull request in the public repo), and say what the last change was and what it did to the show. When a pull request from a listener or DJ is decided this week, that is the Letter. Name a writer only if they signed and asked to be named.
    Read short quotes in the second voice. Name writers only if they signed and asked to be named.
 6. **Scorecard** (optional, 20 seconds). Revisit a past prediction from `predictions.md`, right or wrong.
 7. Sting. Sign-off: one line, then the ident.
+
+## Listening notes (guidance to weigh, not hard rules)
+
+These come from a listener's notes on the December 25 episode ("Page Ten"). They are habits to weigh
+against each week's material. None of them bans a word or a phrase, and none is a rule for a given date.
+The bar behind all of them: someone driving in traffic can follow it, or an aging parent could, and
+nothing depends on having caught an earlier sentence.
+
+- **Name a place people can picture before you give a count.** "Thirteen states" is hard to take in
+  during the first seconds. A region, or "more than a dozen states from the coast to the Midwest," is easier.
+  Check the region against a source before airing. Do not reuse an example from an earlier episode as fact.
+- **Know what day it is.** If the date is a holiday or a day people are marking, a listener may find it odd
+  when the ident says only the date. Acknowledge the day briefly, then go on. This is awareness of the
+  day, not a rule that every holiday gets a line.
+- **Lead with the thing everyone has heard of.** If the subject is in the news (data centers, a lab, a
+  court), name it early and say in plain words why the listener should care, before the plan, the rule or the
+  mechanism. Any claim in an opening about what people feel or pay needs a source before it airs.
+- **Say whether a line is a plan, a fact or the show's view.** The style rules tell the writer to state a
+  position as a fact about the world. That can leave a listener unable to tell what the rule says now from
+  what the show thinks should happen. Put them in separate sentences. First say what is planned or required,
+  as a fact. Then say plainly that the show would go further, with "I" if needed. This is one of the places
+  where "I" carries information.
+- **Do not open by telling listeners that nearly everyone agrees.** If everyone claims to agree, the
+  position is not new, and the show is supposed to bring a new view. Put the weight on what most coverage
+  missed. If the finding is that agreement is hollow, lead with the gap between what is said and what is done.
+- **Use pauses.** A script with no `[[pause]]` is one long stream. After a paragraph with numbers, and
+  between beats of the argument, put a `[[pause 1.0]]` or so, roughly every two or three paragraphs.
+  Silence costs no ElevenLabs characters. Think of a novel's section break: a beat to digest before moving on.
+- **Do not depend on a label.** A name made up for the episode ("page ten") is gone from the listener's head
+  a minute later. Whenever it comes back, say what it is in a clause. The same holds for "the tool," "the
+  rule" and "the author": say which tool, which rule and whose.
+- **Plain beats pithy.** A line that needs unpacking to be understood is too dense for a listener who cannot
+  rewind. Say who did what to whom.
+- **Cut words that imply a lesser version.** "A real hot afternoon" suggests there are fake ones. Say "a hot
+  afternoon." Each intensifier should earn its place.
+- **Between a lecture and a chat.** Write casual but not too casual, structured but not too structured.
+  Contractions, short sentences, and talking to the listener as one person help. Slang and filler do not.
+  Delivery settings live in `config/show.json`. Changing them is a separate decision for the host and DJ.
 
 ## Script format (read by `tools/render.py`)
 
