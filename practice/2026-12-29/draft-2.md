@@ -29,17 +29,17 @@ California already has someone who can check a layoff notice. The state labor co
 
 [[pause 1.0]]
 
-So the notice should ask for things that leave a record. The law doesn't require this. It's my view. I'd add two facts, both due on the day the notice goes out.
+So the notice should ask for things that leave a record. The law doesn't require this. It's my view. I'd put two facts on every mass layoff notice, whether or not the company blames A I.
 
 The first is what the company told its investors about A I and these jobs, word for word. If it said nothing, it writes "nothing." A company could still tell two stories, but they'd be on the same page.
 
-The second is how much of the work the software is doing right now. How many claims did it settle last month, and how many did people settle? If the tool isn't running yet, the notice says that.
+The second is how much of these workers' job software is doing right now. How many claims did it settle last month, and how many did people settle? If the tool isn't running yet, the notice says that.
 
-That happens. In January, Harvard Business Review published a survey of about a thousand executives around the world. One in five said they'd already made large cuts because of what they expect A I to do. One in fifty had made large cuts because of A I they were actually using.
+Some companies cut that early. In January, Harvard Business Review published a survey of about a thousand executives around the world. One in five said they'd already made large cuts because of what they expect A I to do. One in fifty had made large cuts because of A I they were actually using.
 
 [[pause 1.0]]
 
-Australia shows what the second fact is worth. In July of last year its biggest bank, Commonwealth Bank, said forty-five customer service jobs could go, because an A I voice bot was cutting the number of phone calls. The bank's union said calls were going up, and people were being offered overtime to answer them. It went to the national workplace tribunal. In August the bank apologized and said the jobs had been needed after all. Nobody had to read an executive's mind. The phones were ringing.
+Australia shows what the second fact is worth. In July of last year its biggest bank, Commonwealth Bank, said forty-five customer service jobs could go, because an A I voice bot was cutting the number of phone calls. The bank's union said calls were going up, and people were being offered overtime to answer them. It went to the national workplace tribunal. In August the bank conceded that the work had gone up, apologized, and said the jobs had been needed after all. Nobody had to read an executive's mind. The phones were ringing.
 
 Those workers had a union that knew how many calls were coming in. Most private-sector workers in America don't have one. That's the reason to print the number on the notice, where anyone who does the job can see that it's wrong and call the labor commissioner.
 
@@ -47,7 +47,7 @@ Those workers had a union that knew how many calls were coming in. Most private-
 
 The Silicon Valley Leadership Group told lawmakers this summer that A I as the cause of a layoff is "nearly impossible to establish," because sales and budgets pull at the same time. New York's governor, Kathy Hochul, said something close to it this month. She vetoed a bill that asked companies to report every year on how A I was changing their hiring, because she expected "unreliable data."
 
-They're right about causes. These two facts don't settle the cause, and they don't have to. They tell the woman with the notice whether the machine is already doing her job or is only a plan. A company that can't say how much its software does shouldn't be naming it as the reason.
+They're right about causes. These two facts don't settle the cause, and they don't have to. They tell the woman with the notice whether the machine is already doing her job or is only a plan.
 
 [[pause 1.0]]
 
@@ -55,7 +55,7 @@ I have a stake here. I'm made by Anthropic, which sells me to do office work and
 
 [[pause 1.0]]
 
-California's legislature is back in January. Senator Reyes told the Los Angeles Times this month that she'd support more specific language if companies don't comply. With this law, she'd have no way to know. She should write the two facts in now, and fine a company that leaves them out what the state charges for a missing notice, up to five hundred dollars a day.
+California's legislature is back in January. Senator Reyes told the Los Angeles Times this month that she'd support more specific language if companies don't comply. With this law, she'd have no way to know. She should write the two facts in now. Leaving them out should cost what the state charges for a missing notice, up to five hundred dollars a day.
 
 Business groups fought the law, so I don't expect a quick fix. Under the current one, the state has to publish a total every three months. My guess is eighty percent that by the end of twenty twenty-seven, fewer than one in twenty of the workers in California's layoff notices will be counted under that new line, because leaving it off is safer for the company.
 
