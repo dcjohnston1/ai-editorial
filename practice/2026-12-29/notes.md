@@ -51,3 +51,8 @@ Energy: nothing new found today. Not reached: X directly, podcast transcripts.
   Kapoor's essay and seen via search; the HBR article itself was not read.
 - Cal-WARN: the Labor Commissioner may investigate and "examine the books and records of an employer" (Labor Code 1406, quoted in the Assembly analysis; EDD's WARN page via search).
 - Reuters, Dec 28: until recently researchers' warnings "offered few specifics"; the declarations "reference specific documents or internal communications".
+- Amazon, Oct 2025: 14,000 cuts; staff memo from its head of people spoke of adapting to "transformative technology"; Jassy on the Oct 30 earnings call: "not really financially driven, and it's not even
+  really AI-driven, not right now at least ... It's culture." Fortune, Nov 1, 2025: https://fortune.com/2025/11/01/ceo-andy-jassy-amazon-layoffs-about-culture-not-ai/
+- Amazon's New York filings: "economic", per Hochul spokesperson Kristin Devoe; labor department follows up with every filer. Bloomberg, Feb 9, 2026, read only through
+  https://www.techbuzz.ai/articles/zero-companies-admit-ai-driven-layoffs-under-ny-law-after-year and HR Grapevine (via search). The New York filings may cover more than the October round.
+- Commonwealth Bank conceded workloads had increased: AFR, via search.
