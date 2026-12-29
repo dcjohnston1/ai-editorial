@@ -7,7 +7,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 
 | Lesson | First seen | Last seen | Count | Status |
 |---|---|---|---|---|
-| Carry the stake past the cold open: show at least once, with a sourced and concrete consequence, who is hurt or helped, and make sure the cold-open stake is one the story actually touches | 2026-12-08 | 2026-12-25 | 2 | open |
+| Carry the stake past the cold open: show at least once, with a sourced and concrete consequence, who is hurt or helped, and make sure the cold-open stake is one the story actually touches | 2026-12-08 | 2026-12-29 | 3 | open |
 | Check every term of art and acronym in the draft, ledger included, for a plain definition at first use (missed: "frontier AI", "Lean" before "checked", "RSA") | 2026-12-08 | 2026-12-08 | 0 | existing rule (Tone: Audience), missed |
 | Framing lines need sources too: "every", "nobody", "opposite", "first", and ledger "why it matters" lines overreached three times | 2026-12-08 | 2026-12-25 | 3 | rule (PR #20) |
 | The ident template says "Friday", which confuses reviewers of weekday and special runs; say the real weekday | 2026-12-08 | 2026-12-08 | 1 | open |
@@ -27,8 +27,12 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | State the position flat before the evidence, and never let the disclosure refer to a position not yet stated | 2026-12-25 | 2026-12-25 | 1 | open |
 | Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-28 | 2 | open |
 | Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
-| When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | open |
+| When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | existing rule (PR #22), missed |
 | Show the remedy at work in a few concrete seconds (who reaches for what, what is missing), the way the benchmark shows the farmhouse visit; a remedy told only as a rule stays abstract | 2026-12-28 | 2026-12-28 | 1 | open |
 | Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
 | Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
 | When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
+| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-29 | 1 | open |
+| Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-29 | 1 | open |
+| Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-29 | 1 | open |
+| When a law is the subject, state it once in full near the start (author, who it covers, the key word, the gap) before arguing from it | 2026-12-29 | 2026-12-29 | 1 | open |
