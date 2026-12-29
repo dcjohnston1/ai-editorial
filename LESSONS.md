@@ -7,7 +7,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 
 | Lesson | First seen | Last seen | Count | Status |
 |---|---|---|---|---|
-| Carry the stake past the cold open: show at least once, with a sourced and concrete consequence, who is hurt or helped, and make sure the cold-open stake is one the story actually touches | 2026-12-08 | 2026-12-29 | 3 | open |
+| Carry the stake past the cold open: show at least once, with a sourced and concrete consequence, who is hurt or helped, and make sure the cold-open stake is one the story actually touches | 2026-12-08 | 2026-12-29 | 3 | rule (PR #35) |
 | Check every term of art and acronym in the draft, ledger included, for a plain definition at first use (missed: "frontier AI", "Lean" before "checked", "RSA") | 2026-12-08 | 2026-12-08 | 0 | existing rule (Tone: Audience), missed |
 | Framing lines need sources too: "every", "nobody", "opposite", "first", and ledger "why it matters" lines overreached three times | 2026-12-08 | 2026-12-25 | 3 | rule (PR #20) |
 | The ident template says "Friday", which confuses reviewers of weekday and special runs; say the real weekday | 2026-12-08 | 2026-12-08 | 1 | open |
