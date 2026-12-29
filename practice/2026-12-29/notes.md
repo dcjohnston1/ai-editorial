@@ -45,3 +45,9 @@ question and got almost no yes answers. The notice should ask for facts that can
 Models: OpenAI's claimed Birch and Swinnerton-Dyer proof (machine check in progress). Policy: chip export bill becomes law Jan 1 unsigned (in yesterday's script); China's 81-article draft AI law, first review;
 New York RAISE, Colorado, Illinois, Washington laws start Jan 1; FTC and Google children's data. Security: Google limits Gemini on breaking encryption. Money: Japan chip and AI budget. Research: FoFBench.
 Energy: nothing new found today. Not reached: X directly, podcast transcripts.
+
+## Added during revision
+- HBR, Jan 29, 2026 (Davenport and Srinivasan), survey of 1,006 global executives: 21% had made large cuts in anticipation of AI, 2% large cuts tied to AI in actual use. Figures read in Narayanan and
+  Kapoor's essay and seen via search; the HBR article itself was not read.
+- Cal-WARN: the Labor Commissioner may investigate and "examine the books and records of an employer" (Labor Code 1406, quoted in the Assembly analysis; EDD's WARN page via search).
+- Reuters, Dec 28: until recently researchers' warnings "offered few specifics"; the declarations "reference specific documents or internal communications".
