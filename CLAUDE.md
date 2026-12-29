@@ -154,6 +154,8 @@ short sentences, signposts, numbers rounded unless precision matters.
 - Open on what listeners already have in their heads: the subject they have heard about, or the
   bill or noise they already notice. A plan or a rule is not a stake until they know what it is about.
   Name the subject in the first two sentences, and put the new fact after it.
+- Carry the stake past the cold open. Before explaining the law or the mechanism, say who is hurt or helped and what it costs
+  them, in one concrete consequence with a source. A labeled guess will do if no source exists. The stake in the cold open must be one the story actually touches.
 
 ## Episode structure
 
