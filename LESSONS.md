@@ -25,14 +25,17 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | When a party's words and its own document conflict, give its reason or say it gave none | 2026-12-25 | 2026-12-25 | 1 | open |
 | Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-28 | 3 | rule (PR #30) |
 | State the position flat before the evidence, and never let the disclosure refer to a position not yet stated | 2026-12-25 | 2026-12-25 | 1 | open |
-| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-28 | 2 | open |
+| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-30 | 3 | open |
 | Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
 | When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | existing rule (PR #22), missed |
 | Show the remedy at work in a few concrete seconds (who reaches for what, what is missing), the way the benchmark shows the farmhouse visit; a remedy told only as a rule stays abstract | 2026-12-28 | 2026-12-28 | 1 | open |
 | Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
 | Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
 | When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
-| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-29 | 1 | open |
+| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-30 | 2 | open |
 | Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-29 | 1 | open |
-| Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-29 | 1 | open |
+| Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-30 | 2 | open |
 | When a law is the subject, state it once in full near the start (author, who it covers, the key word, the gap) before arguing from it | 2026-12-29 | 2026-12-29 | 1 | open |
+| Build the central scene so it acts out the claim itself (the missing report causes the loss); a scene about a neighboring harm leaves the listener to supply the link | 2026-12-30 | 2026-12-30 | 1 | open |
+| End the argument on its strongest line; a second recommendation to a different party belongs earlier, beside the evidence for it | 2026-12-30 | 2026-12-30 | 1 | open |
+| Count the institutions and rules a listener has to keep apart; cut or merge any that the argument does not need | 2026-12-30 | 2026-12-30 | 1 | open |
