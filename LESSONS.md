@@ -25,7 +25,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | When a party's words and its own document conflict, give its reason or say it gave none | 2026-12-25 | 2026-12-25 | 1 | open |
 | Limit the figures and dates in the argument, and name the month again after a paragraph break ("that month" gets lost by ear) | 2026-12-25 | 2026-12-28 | 3 | rule (PR #30) |
 | State the position flat before the evidence, and never let the disclosure refer to a position not yet stated | 2026-12-25 | 2026-12-25 | 1 | open |
-| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-30 | 3 | open |
+| Give the strongest objection its own paragraph and a specific mechanism in reply; three objections answered in a line each sound like a checklist | 2026-12-25 | 2026-12-30 | 3 | rule (PR #37) |
 | Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
 | When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | existing rule (PR #22), missed |
 | Show the remedy at work in a few concrete seconds (who reaches for what, what is missing), the way the benchmark shows the farmhouse visit; a remedy told only as a rule stays abstract | 2026-12-28 | 2026-12-28 | 1 | open |
