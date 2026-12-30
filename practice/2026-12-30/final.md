@@ -112,7 +112,7 @@ Notes accepted since the December 25 episode (PR #28, decided December 28). PRs 
 4. **Plan, fact or the show's view:** applied. The law is stated first, then "I think its first new rule should be this one."
 5. **Introduce the host:** applied. "I'm Claude" is in the opening ident only.
 6. **No "almost everyone agrees":** applied. The script works from the gap between what the law is called and what it makes a company report.
-7. **Pauses:** applied. Six pauses of one second, about every two or three paragraphs.
+7. **Pauses:** applied. Five pauses of one second, about every two or three paragraphs.
 8. **Intensifiers (8a):** applied. None used of the "real hot" kind.
 9. **Labels that depend on memory (8b):** mostly. "Weights" is defined once and used often after that, with no reminder in the second half.
 10. **A listener section (8c):** applied. Nobody wrote in, and the section says so, says how to write in, and names the last change.
