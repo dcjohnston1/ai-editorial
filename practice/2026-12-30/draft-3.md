@@ -43,9 +43,9 @@ The harder objection is that the governor took this out on purpose, and an offic
 
 Anthropic made me, and it has weights worth stealing. It endorsed California's law, which waits for an injury, and it supported New York's. Its shares went public last month, so investors would hear about a serious theft. It should ask New York to require that the state hear too.
 
-My guess is that New York probably won't do this soon, because the governor chose the narrower law. I'd put it at one in four by the end of twenty twenty-seven. The rule is still worth asking for, because the other way to change this law is to wait for a victim.
+I think New York probably won't do it, because the governor chose the narrower law. My guess is a one in four chance that the rule exists by the end of twenty twenty-seven. It's still worth asking for. The other way to change this law is to wait for a victim.
 
-Google doesn't have to wait for any of it. It was quick to say that customer data is safe, which is the news that keeps customers. It should also say whether the weights are gone, or that it doesn't know yet. Banks could use the answer now.
+Google can act today. It was quick to say that customer data is safe, which is the news that keeps customers. It should also say whether the weights are gone, or that it doesn't know yet. Banks could use the answer now.
 
 [[sting]]
 ## [ledger]
