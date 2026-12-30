@@ -109,6 +109,9 @@ On air:
 - A recommendation names at least one thing it would require: who does what. "A standard" alone is empty.
 - Answer the objection a hostile expert would raise first. It is usually about who pays the checker, or the easy way
   out of your recommendation ("someone else will handle it"). This includes objections to Anthropic's own case.
+- Give the strongest objection its own paragraph. Grant what is true in it, then answer with a specific mechanism: who does what, or which fact makes it
+  fail. Repeating the recommendation is not an answer. Test whether the remedy is a good idea as well as whether it is allowed. Cut or fold in the weaker
+  objections, because several answered in a line each sound like a checklist.
 - Check framing lines against the source before the final draft: "every", "nobody", "first", cause and effect, and any
   line that says what a document leaves out. Say what the source shows and no more. The ledger counts too.
 - Use a number, test, or example only for what it measures, and compare like with like. A solving cost is not a reviewing
