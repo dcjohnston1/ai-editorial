@@ -33,7 +33,7 @@ It'll be needed again. Kevin Powers, who teaches cybersecurity at Boston College
 
 [[pause 1.0]]
 
-A rule won't pay Bishop's December rent. Connecticut could. When the federal government shut down in twenty twenty-five and food benefits stalled, Governor Ned Lamont used state money to help fill people's cards, with no form to send in. He should do that now with unemployment. The state would front the money, and pay itself back from the unemployment fund as the forms come in. Where a payment turns out to be wrong, the state takes the loss.
+A rule won't pay Bishop's December rent. Connecticut could. When the federal government shut down in twenty twenty-five and food benefits stalled, Governor Ned Lamont used state money to help fill people's cards, with no form to send in. He should do that now with unemployment. The state would front the money, and pay itself back from the unemployment fund as the forms come in. If a payment was wrong, the state takes the loss.
 
 That still leaves out people who lost a job in December and were never approved. In Maryland, they can't even apply. Kansas began taking those claims by phone on Monday. Maryland should too.
 
@@ -41,7 +41,7 @@ That still leaves out people who lost a job in December and were never approved.
 
 We've tried paying first, and it went badly. In twenty twenty-three, Congress's watchdog, the G A O, estimated that thieves took at least a hundred billion dollars in pandemic unemployment money. This time officials told the Associated Press that people's bank details were being changed inside the system. Automatic payments sound like a gift to the thieves.
 
-That's why the old records matter. The attacks are believed to have started around December fourth, so Connecticut would pay from November's list, into November's accounts. A thief who changed an account in December gets nothing, and so does a made-up person who applied last month. If somebody got in before that, this won't catch it. It also won't catch the person who found a job in December and got paid anyway. The state should warn people first, and let them say no.
+That's why the old records matter. The attacks are believed to have started around December fourth, so Connecticut should pay from November's list, into November's accounts. A thief who changed an account in December gets nothing, and so does a made-up person who applied last month. If somebody got in before that, this won't catch it. It also won't catch the person who found a job in December and got paid anyway. The state should warn people first, and let them say no.
 
 I'd accept those mistakes. Connecticut is making a bigger one now, with thousands of people it had already approved.
 
