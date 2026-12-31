@@ -36,6 +36,17 @@ What most coverage missed: coverage is about the hack and the restoration date. 
 - California has paid people whose already-paid claims were stuck more than two weeks in review since 2021 (EDD, via search). They still certify. https://edd.ca.gov/en/claim-status
 - Labor Secretary Keith Sonderling (Dec 11 statement): the department will support states getting systems back. No guidance on paying during the outage was found, and no state found paying on last week's amount.
 
+## Added after review 1
+- Proposed rule, US Labor Department, "Unemployment Insurance Program National Minimum Weekly Work Search Requirements", 91 FR, Nov 10, 2026, RIN docket ETA-2026-0100, read (public inspection PDF). States must require five job-search
+  activities a week and must have people report them "as part of the continued claim certification process prior to payment being released". States may excuse the requirement in "a federally declared major disaster as defined
+  under 42 U.S.C. 5122(2)" for up to 26 weeks. The text has no mention of cyberattacks or of a state's own system being down (searched; "cybersecurity" appears once, about state costs). Comments close January 11, 2027.
+  Compliance one year after a final rule. https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements
+- "Major disaster" in the Stafford Act: natural catastrophes and, whatever the cause, fires, floods and explosions (CRS R49008, via search). That a cyberattack does not fit is my reading. https://www.everycrsreport.com/reports/R49008.html
+- Connecticut, Nov 8, 2025: in the federal shutdown Governor Ned Lamont authorized state money for about 35% of November food benefits, loaded onto cards with nothing for people to do.
+  https://portal.ct.gov/governor/news/press-releases/2025/11-2025/governor-lamont-announces-november-snap-benefits-released
+- GAO-22-105162 (June 2022): the Labor Department said identity theft was a main cause of improper payments in the pandemic (via search).
+- Four weeks at $489 is $1,956.
+
 ## Prediction check
 Dec 7: "The algorithm weakened by the AI-found cryptography flaws is publicly confirmed by name", 70% by 2027-07-01. Nextgov, David DiMolfetta, Dec 30: senior administration officials, unnamed, listed DSA, some older
 Diffie-Hellman, pairing-based cryptography, and more widely used curves including P-256 and Ed25519. Scored right. https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/
