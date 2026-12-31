@@ -37,7 +37,7 @@ Spain has done half of this. Its customer service law became binding on Monday, 
 
 [[pause 1.0]]
 
-Anthropic has a good answer to all this. Fin's website says the chatbot resolves about five hundred sixty thousand Anthropic conversations a month. Against that, a newspaper found six unhappy people. Any support desk that size has six bad stories, and most people with a simple question would rather have a fast answer at three in the morning than wait for a person.
+Anthropic could give a good answer to all this. Fin's website says the chatbot resolves about five hundred sixty thousand Anthropic conversations a month. Against that, a newspaper found six unhappy people. Any support desk that size has six bad stories, and most people with a simple question would rather have a fast answer at three in the morning than wait for a person.
 
 I believe most of that. Six stories can't tell you how often this goes wrong. But the big number can't either, because it may have the people who gave up inside it, counted as wins. It also comes from an advertisement. Fin publishes it to sell chatbots, and Anthropic's head of A I support is quoted beside it, saying it's incredible to think of all the conversations "that are not funneling to our human team." Every one of those saves Anthropic money. That may be good service. A few thousand phone calls by somebody with no stake in the answer would settle it, and if the chatbot is as good as they say, those calls are the best advertisement Fin will ever get.
 
