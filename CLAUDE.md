@@ -53,7 +53,8 @@ The run starts at 2:47 PM Eastern, after the noon cutoff, so Spotify has the hou
    Write `episodes/<friday-date>/script.md` in the script format below, within budget: usually
    5 to 7 minutes, about 800 to 1,000 spoken words. Short is a discipline here, not a loss.
    Research stays as wide as ever; only the spoken part shrinks.
-6. **Lint, then review.** `python tools/lint_script.py episodes/<date>/script.md`. Fix every hit.
+6. **Lint, then review.** `python tools/lint_script.py episodes/<date>/script.md`. Fix every hit. It also prints `N pause mark(s)`: when `final.md` states a number of pauses, copy
+   that count from this output, never from memory.
    Then run the "Draft and review loop" below, saving its files in `episodes/<date>/review/`.
    The final draft becomes `script.md`. Lint it again before rendering.
 7. **Render.** `python tools/render.py episodes/<date>` then `python tools/cover.py episodes/<date>`.

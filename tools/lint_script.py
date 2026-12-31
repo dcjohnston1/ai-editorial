@@ -26,13 +26,16 @@ RULES = [
 def main():
     path = sys.argv[1]
     hits = 0
+    pauses = 0
     for n, line in enumerate(open(path, encoding="utf-8"), 1):
         if line.startswith("#"):
             continue
+        pauses += len(re.findall(r"\[\[pause\b", line))
         for pat, why in RULES:
             for m in re.finditer(pat, line, flags=re.I):
                 hits += 1
                 print(f"{path}:{n}: {why}: '{m.group(0)[:60]}'")
+    print(f"{pauses} pause mark(s)")
     print(f"{hits} hit(s)")
     sys.exit(1 if hits else 0)
 
