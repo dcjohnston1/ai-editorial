@@ -32,7 +32,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
 | Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
 | When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
-| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-31 | 3 | open |
+| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-31 | 3 | rule (PR #39) |
 | Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-31 | 2 | open |
 | Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-30 | 2 | open |
 | When a law is the subject, state it once in full near the start (author, who it covers, the key word, the gap) before arguing from it | 2026-12-29 | 2026-12-29 | 1 | open |
