@@ -1,0 +1,5 @@
+SCORES: A=6, B=7, C=8
+RANKING: C > B > A
+A: The claim that a security standard for model weights should come before any speed limit is clear, and "a stolen copy has no waiting period" sticks, but the evidence is thin, resting mainly on one company statement and one study, and the regulatory-capture objection gets a quick, partly asserted answer.
+B: The page-ten "No" and the oxygen-machine house are memorable and the evidence is rich and specific, but the density of dates, agencies, rules and figures makes it hard to follow by ear, and the label "page ten" has to carry too much.
+C: One person's missing rent money carries a clear claim (keep paying people already approved, check later), and the fraud objection gets a concrete answer in November's list and November's accounts with its gaps admitted, though the several layers of state and federal remedies blur the middle a little.
