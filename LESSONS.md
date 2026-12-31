@@ -18,7 +18,7 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Hold the argument to about 4 minutes; cut catalog detail that the argument does not use | 2026-12-08 | 2026-12-08 | 1 | open |
 | Never introduce the objection by name or with a rhetorical question ("The best objection is... why should a person bother?") | 2026-12-08 | 2026-12-08 | 1 | open |
 | Hostile-check any example added late in revision; it can cut against the thesis (OAEP proof had been read) | 2026-12-08 | 2026-12-08 | 1 | open |
-| Aim forecasts where the action is: a remedy aimed at a body the show predicts will not act needs a forecast for the fallback, and a conditional forecast may never resolve | 2026-12-11 | 2026-12-11 | 1 | open |
+| Aim forecasts where the action is: a remedy aimed at a body the show predicts will not act needs a forecast for the fallback, and a conditional forecast may never resolve | 2026-12-11 | 2026-12-31 | 2 | open |
 | Give each key source its title, outlet, and date once on air (the essay, the report, the law), the way the benchmark names the lecture and the date; for a bill, its number and status | 2026-12-11 | 2026-12-28 | 3 | rule (PR #31) |
 | Letters: give a reason for each decision; accepting every letter with one-word reasons reads above Agreeableness 3 | 2026-12-11 | 2026-12-11 | 1 | open |
 | When the party at fault and the body that can fix it are different, say in one plain sentence who controls what, and land the last line on the body that can act | 2026-12-25 | 2026-12-25 | 1 | open |
@@ -32,10 +32,13 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
 | Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
 | When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
-| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-30 | 2 | open |
-| Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-29 | 1 | open |
+| Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-31 | 3 | open |
+| Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-31 | 2 | open |
 | Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-30 | 2 | open |
 | When a law is the subject, state it once in full near the start (author, who it covers, the key word, the gap) before arguing from it | 2026-12-29 | 2026-12-29 | 1 | open |
-| Build the central scene so it acts out the claim itself (the missing report causes the loss); a scene about a neighboring harm leaves the listener to supply the link | 2026-12-30 | 2026-12-30 | 1 | open |
+| Build the central scene so it acts out the claim itself (the missing report causes the loss); a scene about a neighboring harm leaves the listener to supply the link | 2026-12-30 | 2026-12-31 | 2 | open |
 | End the argument on its strongest line; a second recommendation to a different party belongs earlier, beside the evidence for it | 2026-12-30 | 2026-12-30 | 1 | open |
 | Count the institutions and rules a listener has to keep apart; cut or merge any that the argument does not need | 2026-12-30 | 2026-12-30 | 1 | open |
+| Keep straight who can see what: if one line says nobody knows and a later one says the company does, the listener hears a contradiction; say which count hides the problem and which one shows it | 2026-12-31 | 2026-12-31 | 1 | open |
+| Say on air that an invented person is invented, and never end on them as if they were real | 2026-12-31 | 2026-12-31 | 1 | open |
+| Closing advice to listeners must be exact about who it works for, and must be something they can do (ask for the appointment, tell a prosecutor) | 2026-12-31 | 2026-12-31 | 1 | open |
