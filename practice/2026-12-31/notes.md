@@ -14,6 +14,8 @@ up as a customer who was helped. The law needs a published, outside-checked coun
 - Fin's billing page (read): a resolution counts when the customer "either confirms the answer was satisfactory (confirmed resolution), or exits the conversation without requesting further assistance (assumed
   resolution)". 99 cents. Final 48 hours after the first answer. Not counted or billed if the customer asks for a person by default rules, or comes back within 48 hours. A preconfigured handoff is billed.
   https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes
+- Same page, FAQ (read): "If a customer is frustrated with Fin's answer and just leaves, is that billed?" Answer: it "is counted as an Assumed Resolution and will be charged", unless Fin detects the frustration and
+  hands over. Fin's reports can already split assumed from confirmed (search summary of its help pages): https://www.intercom.com/help/en/articles/7837533-fin-ai-agent-report
 - Fin's Anthropic case study (read): more than 560,000 resolutions a month, 79% resolution rate; Isabel Larrow, Head of AI Support: "which is incredible when you think of all the conversations that are not
   funneling to our human team". Undated. It does not say how many were assumed. https://fin.ai/customers/anthropic-transformation
 - Anthropic's own case study says Fin was powered by Claude. Fin now also advertises its own models. https://claude.com/customers/intercom
@@ -25,7 +27,8 @@ up as a customer who was helped. The law needs a published, outside-checked coun
 - Introduced in January at five minutes: https://cwad9.org/news/press-release-ab-1609-right-human-customer-services-act
 - Fiscal note (Aug 20 analysis): state costs "depend on whether the Attorney General pursues enforcement actions".
 - Spain, Ley 10/2025 (BOE text read): art. 8, 95% of requests for a person met in under three minutes on average; art. 8.3, a supervisor on request; art. 21 and 22, yearly evaluation, yearly audit by an accredited
-  outside firm, published on the company's site. Twelve months to comply, ended Dec 28, 2026. Banks are exempt from some of it. https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698
+  outside firm, published on the company's site. Twelve months to comply, ended Dec 28, 2026. Art. 22: measured figures must be within 5% of the true value. Art. 18: the company must also
+  measure customer satisfaction. No rule found that counts people who gave up. Banks are exempt from some of it. https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698
 
 ## Limits
 - Six complaints do not show how common the problem is. Nobody outside can tell, which is the point.
