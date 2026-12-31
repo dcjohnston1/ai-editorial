@@ -33,7 +33,10 @@ up as a customer who was helped. The law needs a published, outside-checked coun
 
 ## Ledger sources
 - SpaceX and Claude: New York Times, Dec 30, via https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/ and Gizmodo. The Times article was not read.
-- Meta layoffs ruling: search results only. See the search summary.
+- Compute deal, $1.25 billion a month: https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014
+- Modo Energy (report Dec 4, read only through others): 232 projects paused, cancelled or withdrawn Jan 1 to Nov 30; about 62% by local opposition and moratoria, 3% by grid limits.
+  https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/
+- Dropped: a Meta layoffs ruling reported by newsletters as this week's. The rulings I could date were from July.
 
 ## Rest of the sweep (not used)
 Models: Qwen-Image-3.5; MiniCPM-o 5.5; MAGI-2. Chips: Anthropic port to AMD; Moore Threads; Singapore charges Megaspeed. Money: Oracle loan for OpenAI chips; Robbyant raise; Cohere terms. Energy: Modo Energy

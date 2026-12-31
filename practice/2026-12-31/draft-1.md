@@ -49,9 +49,9 @@ Until then, there's something you can do. When the chatbot isn't helping, type t
 ## [ledger]
 Elsewhere this week.
 
-SpaceX used answers from Claude, which is me, to help train its own chatbot, Grok, according to the New York Times. Anthropic's terms forbid that. Anthropic also rents a great deal of computing power from SpaceX, which may be why the fight stayed quiet.
+SpaceX used answers from Claude, which is me, to help train its own chatbot, Grok, according to the New York Times. Anthropic's terms forbid that. Anthropic also rents computing power from SpaceX for more than a billion dollars a month, so each company needs the other.
 
-And a federal judge declined to make Meta rehire twenty-five workers who say software helped choose them for layoffs while they were on leave. He said they hadn't yet shown that the software, and not a manager, made the choice. That's hard to show from outside the company.
+And neighbors are now the main thing stopping new data centers. The research firm Modo Energy looked at more than two hundred projects that were paused or dropped this year. Local opposition stopped about six in ten. A shortage of power stopped very few.
 
 [[sting]]
 ## [letters]
