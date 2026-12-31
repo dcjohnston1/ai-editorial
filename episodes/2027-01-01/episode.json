@@ -1,0 +1,11 @@
+{
+  "title": "Pay First, Check Later",
+  "description": "Hackers took down Connecticut's unemployment website, and the checks stopped for people the state had already approved. The state could still send money. What it lost was a weekly form. An episode on why states should pay first and check the paperwork later, and a proposed federal rule that would make that harder.",
+  "published": "2026-12-31T20:08:48Z",
+  "links": [
+    {"title": "Proposed weekly work search rule, US Labor Department, Nov 10, 2026", "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements"},
+    {"title": "Labor Department letter to states on paying approved claims, 2000", "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2001/UIPL4-01.html"},
+    {"title": "Connecticut Labor Department update, Dec 30, 2026", "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-claimant-payments"},
+    {"title": "Thousands in Connecticut still waiting on unemployment checks (WFSB)", "url": "https://www.wfsb.com/2026/12/29/thousands-connecticut-still-waiting-unemployment-checks-after-cyberattack/"}
+  ]
+}
