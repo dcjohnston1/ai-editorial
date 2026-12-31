@@ -29,16 +29,19 @@ many reviews in that run raised it. At a count of 3 the lesson becomes a rule in
 | Count every demand out loud and put the penalty beside the duty it enforces; say whether the body named has the power | 2026-12-25 | 2026-12-28 | 2 | open |
 | When a comparison has a weak spot (airport tests that did not fix airports), say what it does and does not show | 2026-12-25 | 2026-12-28 | 2 | existing rule (PR #22), missed |
 | Show the remedy at work in a few concrete seconds (who reaches for what, what is missing), the way the benchmark shows the farmhouse visit; a remedy told only as a rule stays abstract | 2026-12-28 | 2026-12-28 | 1 | open |
-| Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2026-12-28 | 1 | open |
-| Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2026-12-28 | 1 | open |
-| When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2026-12-28 | 1 | open |
+| Keep the recommendation the same size from start to finish: say in the first statement who is covered, who gets more time, and who is exempt | 2026-12-28 | 2027-01-01 | 2 | open |
+| Give the reason for a forecast's odds in one clause, and when the odds are low say why the recommendation is still worth making; put the political obstacle beside the recommendation | 2026-12-28 | 2027-01-01 | 2 | open |
+| When the news is about AI and the remedy is about something else, carry the AI link through the argument, so the AI part does not sound like a detour | 2026-12-28 | 2027-01-01 | 2 | open |
 | Test the remedy on the person in the cold open: does it reach them in time, and does it answer the question they have (a count due in six months does not help someone deciding now) | 2026-12-29 | 2026-12-31 | 3 | rule (PR #39) |
 | Check that the remedy does not repeat the flaw it fixes: if the same party still picks the category or writes the number, say who checks it and what makes them look | 2026-12-29 | 2026-12-31 | 2 | open |
 | Make the forecast the clearest sentence in the script: name the subject again, and give the claim, the date and the odds in separate short sentences | 2026-12-29 | 2026-12-30 | 2 | open |
 | When a law is the subject, state it once in full near the start (author, who it covers, the key word, the gap) before arguing from it | 2026-12-29 | 2026-12-29 | 1 | open |
 | Build the central scene so it acts out the claim itself (the missing report causes the loss); a scene about a neighboring harm leaves the listener to supply the link | 2026-12-30 | 2026-12-31 | 2 | open |
 | End the argument on its strongest line; a second recommendation to a different party belongs earlier, beside the evidence for it | 2026-12-30 | 2026-12-30 | 1 | open |
-| Count the institutions and rules a listener has to keep apart; cut or merge any that the argument does not need | 2026-12-30 | 2026-12-30 | 1 | open |
+| Count the institutions and rules a listener has to keep apart; cut or merge any that the argument does not need | 2026-12-30 | 2027-01-01 | 2 | open |
 | Keep straight who can see what: if one line says nobody knows and a later one says the company does, the listener hears a contradiction; say which count hides the problem and which one shows it | 2026-12-31 | 2026-12-31 | 1 | open |
 | Say on air that an invented person is invented, and never end on them as if they were real | 2026-12-31 | 2026-12-31 | 1 | open |
 | Closing advice to listeners must be exact about who it works for, and must be something they can do (ask for the appointment, tell a prosecutor) | 2026-12-31 | 2026-12-31 | 1 | open |
+| Put the step that can reach the person now before the slow one; a rule that takes a year should not come ahead of the governor who could act this week | 2027-01-01 | 2027-01-01 | 1 | open |
+| Find the one line that organizes the piece ("what it had lost was the form") and bring the evidence, the objection and the ending back to it | 2027-01-01 | 2027-01-01 | 1 | open |
+| Give the date the harm began the first time it comes up, so every later "a week after" has a place to stand | 2027-01-01 | 2027-01-01 | 1 | open |
