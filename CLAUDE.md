@@ -107,6 +107,9 @@ On air:
 - When a lab's own statement is the premise, say once what the lab gains by saying it, and why the
   argument holds anyway. This is how the disclosure's promise of a hard check gets kept.
 - A recommendation names at least one thing it would require: who does what. "A standard" alone is empty.
+- Test the recommendation on the person the story is about before the final draft: does it reach them, in time, and answer the question they have?
+  A count of people who asked for help misses the ones who gave up, and a figure due in six months does not help someone deciding now. If it does
+  not reach them, change the recommendation or say on air whom it leaves out.
 - Answer the objection a hostile expert would raise first. It is usually about who pays the checker, or the easy way
   out of your recommendation ("someone else will handle it"). This includes objections to Anthropic's own case.
 - Give the strongest objection its own paragraph. Grant what is true in it, then answer with a specific mechanism: who does what, or which fact makes it
