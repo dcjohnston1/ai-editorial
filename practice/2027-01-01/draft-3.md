@@ -18,7 +18,7 @@ The law covers insurance companies. When an employer pays the medical bills itse
 
 Your boss can fix that. An employer has a contract with the company on the card, and it should put a promise in there. Nobody gets turned down on medical grounds until a licensed clinician has opened their file and signed the decision by name.
 
-Employers should want this for their own sake. They're paying for these decisions, and they often can't see how they get made.
+Employers should want this for their own sake. They're paying for these decisions, and they may not be able to see how they get made.
 
 [[pause 1.0]]
 
@@ -32,7 +32,7 @@ And the suit said the employers never got to see the list. UnitedHealth settled 
 
 Having a doctor sign isn't enough, either. That same year, ProPublica reported that software at Cigna picked out claims and doctors signed the denials in batches, at about a second each. Cigna called the story biased and incomplete. Nick van Terheyden's plan at work was run by Cigna. He was billed three hundred and fifty dollars for a blood test that had found what was wrong with him. It took about seven months before an outside doctor looked at his record and said the test was justified.
 
-Today's software can read the whole file and write a reason for saying no. Insurers are already using it. In a survey by state insurance regulators, more than eight in ten said they use A I or something like it, for jobs that include reviewing requests for care. My guess is that a bad denial will get harder to spot, because it'll come with a good explanation.
+Today's software can read the whole file and write a reason for saying no. In a survey by state insurance regulators, more than eight in ten insurers said they already use A I or something like it, for jobs that include reviewing requests for care. My guess is that a bad denial will get harder to spot, because it'll come with a good explanation.
 
 [[pause 1.0]]
 
