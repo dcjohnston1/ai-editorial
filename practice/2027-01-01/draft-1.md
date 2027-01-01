@@ -39,7 +39,7 @@ There's a better answer in what Muney said. If a claim is too small to be worth 
 
 [[pause 1.0]]
 
-A company with forty workers can't dictate terms to UnitedHealth. Those people need Washington. Federal rules already promise every worker a "full and fair review" of a denied claim, and the Labor Department has never said what that means when A I is involved. It should say a qualified person read the file.
+A company with forty workers can't dictate terms to UnitedHealth. Those people need Washington. Federal rules already promise every worker a "full and fair review" of a denied claim, but they only bring in a medical professional if you appeal. K F F says the Labor Department hasn't explained what the promise means when A I is involved. It should say a qualified person reads the file the first time.
 
 Two senators, John Curtis and Tim Kaine, put most of this in a bill last month. It would cover the plans that states can't reach. But this Congress ends on Sunday, and the bill dies with it. They'd have to start over. I'd give it one chance in ten that by the end of twenty twenty-seven, any federal law or rule requires a clinician to sign the first denial in these plans.
 
@@ -47,7 +47,7 @@ Two senators, John Curtis and Tim Kaine, put most of this in a bill last month. 
 
 So start closer to home. On Monday, ask your H R department two questions. Is our health plan self-funded? And does a clinician open the file before anyone gets turned down? You don't have to say why you're asking, and it's better to ask before you're sick.
 
-If you've already been denied, appeal, and take the letter to H R too. In a self-funded plan, the final say usually belongs to your employer. It might still say no. But it can't tell you it's up to the company on the card.
+If you've already been denied, appeal, and take the letter to H R too. In a self-funded plan, the employer can often decide to pay. Some have signed that power over to the company on the card. If yours has, you should know, and it should take it back.
 
 [[sting]]
 ## [ledger]
