@@ -46,3 +46,10 @@ insurer on the card is only the administrator, and state law generally does not 
 Models: Grok 5 beta; River-1-Base; Xing4.1-Flash weights trained on Ascend chips. Safety: six labs' Dec 31 deadline to hire outside auditors, no reliable report of names. Courts: China's top court says an inventor must be
 human. Policy: Illinois, New York, California laws today; California companion-chatbot toy ban. Privacy: Codex uploading code changes. Money: Manifold AI raise. Energy: orbital data center clearance at FCC. Labor: nothing new.
 Not reached: X directly, podcast transcripts.
+
+## Added during revision
+- Nick van Terheyden, Maryland, plan at work "managed by Cigna": $350 vitamin D test (fall 2021) denied as not medically necessary although it confirmed the deficiency; internal appeal lost in April 2022; outside reviewer
+  sided with him in late June, seven months after the test; Cigna paid. ProPublica does not say whether his employer's plan was self-funded. Same ProPublica article.
+- NAIC survey, 93 insurers in 16 states: 84% use AI or machine learning for a broad range of tasks, such as utilization management and prior authorization (read in KFF's analysis, not at NAIC).
+- KFF: employers as fiduciaries must act in enrollees' interest and monitor vendors; rarely enforced.
+- "Contracts usually change at renewal" and "some clinics would pad small bills" are general reasoning, not sourced facts.
