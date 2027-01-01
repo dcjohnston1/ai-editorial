@@ -108,6 +108,8 @@ On air:
 - When a lab's own statement is the premise, say once what the lab gains by saying it, and why the
   argument holds anyway. This is how the disclosure's promise of a hard check gets kept.
 - A recommendation names at least one thing it would require: who does what. "A standard" alone is empty.
+- Check that the remedy does not repeat the flaw it fixes. If a signature was the weak point, a second signature is not the cure. Say who checks, who pays the
+  checker, what record shows the work was done, and what it costs the party that failed.
 - Test the recommendation on the person the story is about before the final draft: does it reach them, in time, and answer the question they have?
   A count of people who asked for help misses the ones who gave up, and a figure due in six months does not help someone deciding now. If it does
   not reach them, change the recommendation or say on air whom it leaves out.
@@ -121,6 +123,10 @@ On air:
 - Use a number, test, or example only for what it measures, and compare like with like. A solving cost is not a reviewing
   cost, and a test of AI agents proves nothing about human insiders. If the best evidence covers a neighboring question, say so
   in the same breath, and do not rest the recommendation or the answer to an objection on it.
+- When the news is about AI and the evidence or the remedy is about something else, say so before telling the example, and say what AI changes and how much of
+  that is known. The AI part should run through the argument, so that it never sounds like a detour.
+- Count the companies, agencies, laws and people a listener has to keep apart. Cut or merge any the argument does not need, give each of the rest one plain
+  name, and use that name every time.
 - Limit figures and dates in the argument. At most two numbers in a paragraph, and one version of each finding. Repeat the month or the day
   after a paragraph break, and never make the listener do calendar arithmetic ("last Wednesday", then "December twentieth").
 - Name each key source once on air: who made it, what it is, and when ("a guide from a Harvard patient safety group, twenty seventeen"). For a bill
